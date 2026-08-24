@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rutas del Vino - Chuquisaca | Los Cintis</title>
+    <!-- Tipografías de Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- FontAwesome para Iconos -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        darkBase: '#0f172a',
+                        blueAccent: '#3b82f6',
+                        blueGlow: 'rgba(59, 130, 246, 0.25)',
+                        cardBg: 'rgba(255, 255, 255, 0.04)',
+                    },
+                    fontFamily: {
+                        space: ['Space Grotesk', 'sans-serif'],
+                        sora: ['Sora', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body { font-family: 'Sora', sans-serif; background-color: #0f172a; color: #ffffff; }
+        h1, h2, h3, h4 { font-family: 'Space Grotesk', sans-serif; font-weight: 700; }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.03);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(59, 130, 246, 0.25);
+        }
+        .page-section { display: none; }
+        .page-section.active { display: block; }
+    </style>
+</head>
+<body class="bg-darkBase text-white min-h-screen flex flex-col justify-between selection:bg-blue-500 selection:text-white">
+
+    <!-- BARRA DE NAVEGACIÓN SUPERIOR -->
+    <header class="sticky top-0 z-50 bg-[#0f172a]/90 backdrop-blur-md border-b border-white/[0.08]">
+        <div class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#" onclick="switchPage('landing')" class="flex items-center gap-2 cursor-pointer">
+                <i class="fa-solid fa-wine-bottle text-blueAccent text-2xl"></i>
+                <span class="font-space font-bold text-lg tracking-wider text-white">RUTAS DEL VINO</span>
+            </a>
+            
+            <!-- Botón Menú Hamburguesa Móvil -->
+            <button id="menu-btn" class="md:hidden text-white focus:outline-none p-2 cursor-pointer" aria-label="Abrir menú">
+                <svg id="menu-icon" class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg>
+            </button>
+
+            <!-- Menú de Enlaces (Páginas) -->
+            <nav id="nav-menu" class="hidden md:flex flex-col md:flex-row items-center gap-6 absolute md:relative top-full left-0 w-full md:w-auto bg-[#0f172a] md:bg-transparent p-6 md:p-0 border-b border-white/10 md:border-none shadow-2xl md:shadow-none">
+                <button onclick="switchPage('landing')" class="nav-link text-sm text-slate-300 hover:text-white transition-colors cursor-pointer">Inicio</button>
+                <button onclick="switchPage('camargo')" class="nav-link text-sm text-slate-300 hover:text-white transition-colors cursor-pointer">Camargo</button>
+                <button onclick="switchPage('villaabecia')" class="nav-link text-sm text-slate-300 hover:text-white transition-colors cursor-pointer">Villa Abecia</button>
+                <button onclick="switchPage('lascarreras')" class="nav-link text-sm text-slate-300 hover:text-white transition-colors cursor-pointer">Las Carreras</button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- CONTENEDOR PRINCIPAL DE LAS 4 PÁGINAS (SPA) -->
+    <main class="flex-grow max-w-6xl mx-auto px-6 py-10 w-full">
+
+        <!-- ================= PAGE 1: LANDING PRINCIPAL ================= -->
+        <section id="page-landing" class="page-section active space-y-16">
+            <!-- Hero Banner -->
+            <div class="flex flex-col md:flex-row items-center gap-12 py-10">
+                <div class="flex-1 space-y-6 text-center md:text-left">
+                    <span class="inline-block px-4 py-1.5 rounded-full bg-blue-500/10 border border-blue-500/30 text-blue-400 text-xs font-semibold uppercase tracking-widest">
+                        Valle de Los Cinti • Chuquisaca
+                    </span>
+                    <h1 class="text-4xl md:text-6xl font-extrabold tracking-tight leading-tight">
+                        Descubre la <span class="text-blue-500">Ruta del Vino</span> y Tradiciones
+                    </h1>
+                    <p class="text-slate-300 text-base md:text-lg max-w-xl mx-auto md:mx-0">
+                        Un recorrido inmersivo a través de bodegas históricas, cañones imponentes, gastronomía única y uvas de altura cultivadas al sur de Bolivia.
+                    </p>
+                    <div class="flex flex-wrap justify-center md:justify-start gap-4">
+                        <button onclick="switchPage('camargo')" class="bg-blueAccent hover:bg-blue-600 text-white font-bold py-3 px-8 rounded-full shadow-lg shadow-blue-500/30 transition-all">
+                            Explorar Camargo
+                        </button>
+                        <button onclick="switchPage('villaabecia')" class="glass-card hover:bg-white/10 text-white font-semibold py-3 px-8 rounded-full transition-all">
+                            Ver Villa Abecia
+                        </button>
+                    </div>
+                </div>
+                <div class="flex-1 w-full max-w-md">
+                    <div class="glass-card rounded-2xl overflow-hidden p-2 shadow-2xl">
+                        <img src="https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?auto=format&fit=crop&w=800&q=80" alt="Viñedos y Vinos de Los Cintis" class="w-full h-80 object-cover rounded-xl">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Destinos Grid (Las 3 Ciudades) -->
+            <div>
+                <h2 class="text-2xl md:text-3xl font-bold text-center mb-10">Municipios de la Ruta Turística</h2>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <!-- Camargo Card -->
+                    <div onclick="switchPage('camargo')" class="glass-card rounded-2xl p-6 cursor-pointer hover:border-blue-400 transition-all group">
+                        <div class="h-48 rounded-xl overflow-hidden mb-4">
+                            <img src="https://images.unsplash.com/photo-1506377247377-2a5b3b417ebb?auto=format&fit=crop&w=600&q=80" alt="Camargo" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                        </div>
+                        <h3 class="text-xl font-bold mb-2 text-blue-400">Camargo</h3>
+                        <p class="text-slate-400 text-sm mb-4">La cuna del Singani e histórica capital vitivinícola del Valle de Cinti con más de 18 bodegas.</p>
+                        <span class="text-xs font-semibold text-white flex items-center gap-1 group-hover:underline">Ver actividades y bodegas <i class="fa-solid fa-arrow-right"></i></span>
+                    </div>
+                    <!-- Villa Abecia Card -->
+                    <div onclick="switchPage('villaabecia')" class="glass-card rounded-2xl p-6 cursor-pointer hover:border-blue-400 transition-all group">
+                        <div class="h-48 rounded-xl overflow-hidden mb-4">
+                            <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=600&q=80" alt="Villa Abecia" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                        </div>
+                        <h3 class="text-xl font-bold mb-2 text-blue-400">Villa Abecia</h3>
+                        <p class="text-slate-400 text-sm mb-4">Famosa por sus pozas naturales de agua cristalina, arte rupestre ancestral y frutos libres de agrotóxicos.</p>
+                        <span class="text-xs font-semibold text-white flex items-center gap-1 group-hover:underline">Ver actividades y pozas <i class="fa-solid fa-arrow-right"></i></span>
+                    </div>
+                    <!-- Las Carreras Card -->
+                    <div onclick="switchPage('lascarreras')" class="glass-card rounded-2xl p-6 cursor-pointer hover:border-blue-400 transition-all group">
+                        <div class="h-48 rounded-xl overflow-hidden mb-4">
+                            <img src="https://images.unsplash.com/photo-1543353071-873f17a7a088?auto=format&fit=crop&w=600&q=80" alt="Las Carreras" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                        </div>
+                        <h3 class="text-xl font-bold mb-2 text-blue-400">Las Carreras</h3>
+                        <p class="text-slate-400 text-sm mb-4">Punto clave del circuito de haciendas coloniales, cañones imponentes y tradición vitivinícola única.</p>
+                        <span class="text-xs font-semibold text-white flex items-center gap-1 group-hover:underline">Ver detalles y atractivos <i class="fa-solid fa-arrow-right"></i></span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= PAGE 2: CAMARGO ================= -->
+        <section id="page-camargo" class="page-section space-y-12">
+            <div class="flex items-center gap-4">
+                <button onclick="switchPage('landing')" class="text-slate-400 hover:text-white"><i class="fa-solid fa-arrow-left"></i> Volver</button>
+                <span class="text-xs uppercase text-blue-400 tracking-widest font-semibold">Municipio de Chuquisaca</span>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+                <div class="space-y-6">
+                    <h1 class="text-4xl md:text-5xl font-extrabold text-blue-400">Camargo</h1>
+                    <p class="text-slate-300 text-base leading-relaxed">
+                        Reconocida como la capital de la región de Los Cintis y cuna histórica del Singani boliviano. Posee alrededor de 18 bodegas activas que combinan estructuras coloniales con técnicas modernas de producción vinícola.
+                    </p>
+                    <div class="glass-card p-4 rounded-xl border-l-4 border-blue-500">
+                        <h4 class="font-bold text-white mb-1"><i class="fa-solid fa-utensils text-blue-400 mr-2"></i> Gastronomía Típica</h4>
+                        <p class="text-sm text-slate-300">La tradicional Picana Cinteña (acompañada con pasas de uva y carne suave al jugo de vino), acompañada de la clásica chicha o un ponche cinteño.</p>
+                    </div>
+                </div>
+                <div class="rounded-2xl overflow-hidden shadow-2xl glass-card p-2">
+                    <img src="https://images.unsplash.com/photo-1506377247377-2a5b3b417ebb?auto=format&fit=crop&w=800&q=80" alt="Camargo Viñedos" class="w-full h-72 object-cover rounded-xl">
+                </div>
+            </div>
+
+            <!-- Actividades y Atractivos -->
+            <div class="space-y-6">
+                <h3 class="text-2xl font-bold">Actividades y Cosas para Hacer en Camargo</h3>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                    <div class="glass-card p-6 rounded-xl space-y-3">
+                        <div class="text-blue-400 text-2xl"><i class="fa-solid fa-wine-glass-empty"></i></div>
+                        <h4 class="font-bold text-lg">Ruta de Bodegas Patrimoniales</h4>
+                        <p class="text-slate-300 text-sm">Visita bodegas históricas como San Pedro (cuna del Singani desde hace siglos), Cepa de Oro y Tierra Alta para catas guiadas.</p>
+                    </div>
+                    <div class="glass-card p-6 rounded-xl space-y-3">
+                        <div class="text-blue-400 text-2xl"><i class="fa-solid fa-hotel"></i></div>
+                        <h4 class="font-bold text-lg">Turismo de Hacienda</h4>
+                        <p class="text-slate-300 text-sm">Recorrido por antiguas haciendas coloniales y casonas que muestran la arquitectura tradicional del valle.</p>
+                    </div>
+                    <div class="glass-card p-6 rounded-xl space-y-3">
+                        <div class="text-blue-400 text-2xl"><i class="fa-solid fa-calendar-days"></i></div>
+                        <h4 class="font-bold text-lg">Feria Cultural Vitivinícola</h4>
+                        <p class="text-slate-300 text-sm">Participa en eventos anuales y festivales culturales con música en vivo, degustaciones y la tradicional pisada de uva.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= PAGE 3: VILLA ABECIA ================= -->
+        <section id="page-villaabecia" class="page-section space-y-12">
+            <div class="flex items-center gap-4">
+                <button onclick="switchPage('landing')" class="text-slate-400 hover:text-white"><i class="fa-solid fa-arrow-left"></i> Volver</button>
+                <span class="text-xs uppercase text-blue-400 tracking-widest font-semibold">Municipio de Los Cintis</span>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+                <div class="space-y-6">
+                    <h1 class="text-4xl md:text-5xl font-extrabold text-blue-400">Villa Abecia</h1>
+                    <p class="text-slate-300 text-base leading-relaxed">
+                        Un paraíso de clima cálido rodeado de enormes piedras coloradas. Destaca por su producción frutal completamente libre de agrotóxicos y su impresionante cadena de balnearios naturales.
+                    </p>
+                    <div class="glass-card p-4 rounded-xl border-l-4 border-blue-500">
+                        <h4 class="font-bold text-white mb-1"><i class="fa-solid fa-utensils text-blue-400 mr-2"></i> Tradición Culinaria</h4>
+                        <p class="text-sm text-slate-300">Anticuchos artesanales al carbón por las tardes, exquisitos postres con duraznos y brevas, y el famoso destilado de higo "500".</p>
+                    </div>
+                </div>
+                <div class="rounded-2xl overflow-hidden shadow-2xl glass-card p-2">
+                    <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=80" alt="Villa Abecia Naturaleza" class="w-full h-72 object-cover rounded-xl">
+                </div>
+            </div>
+
+            <!-- Actividades y Atractivos -->
+            <div class="space-y-6">
+                <h3 class="text-2xl font-bold">Actividades y Cosas para Hacer en Villa Abecia</h3>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                    <div class="glass-card p-6 rounded-xl space-y-3">
+                        <div class="text-blue-400 text-2xl"><i class="fa-solid fa-water"></i></div>
+                        <h4 class="font-bold text-lg">Las Pozas del Río Chico</h4>
+                        <p class="text-slate-300 text-sm">Caminata por el cauce para descubrir una cadena de más de 20 pozas naturales de agua cristalina ideal para sumergirse.</p>
+                    </div>
+                    <div class="glass-card p-6 rounded-xl space-y-3">
+                        <div class="text-blue-400 text-2xl"><i class="fa-solid fa-mountain-sun"></i></div>
+                        <h4 class="font-bold text-lg">Pinturas Rupestres</h4>
+                        <p class="text-slate-300 text-sm">Exploración arqueológica guiada para observar petroglifos, grabados antiguos y arte en rocas milenarias.</p>
+                    </div>
+                    <div class="glass-card p-6 rounded-xl space-y-3">
+                        <div class="text-blue-400 text-2xl"><i class="fa-solid fa-face-laugh-beam"></i></div>
+                        <h4 class="font-bold text-lg">Carnaval de tus Sueños</h4>
+                        <p class="text-slate-300 text-sm">Disfruta de una de las festividades más alegres de la región con chicha, guindao y hospitalidad única.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= PAGE 4: LAS CARRERAS ================= -->
+        <section id="page-lascarreras" class="page-section space-y-12">
+            <div class="flex items-center gap-4">
+                <button onclick="switchPage('landing')" class="text-slate-400 hover:text-white"><i class="fa-solid fa-arrow-left"></i> Volver</button>
+                <span class="text-xs uppercase text-blue-400 tracking-widest font-semibold">Municipio Vitivinícola</span>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+                <div class="space-y-6">
+                    <h1 class="text-4xl md:text-5xl font-extrabold text-blue-400">Las Carreras</h1>
+                    <p class="text-slate-300 text-base leading-relaxed">
+                        El punto final o de partida de la majestuosa Ruta del Vino en los Cintis. Con bodegas artesanales y de altura, Las Carreras impresiona por sus paisajes flanqueados por enormes cañones y formaciones geológicas únicas.
+                    </p>
+                    <div class="glass-card p-4 rounded-xl border-l-4 border-blue-500">
+                        <h4 class="font-bold text-white mb-1"><i class="fa-solid fa-utensils text-blue-400 mr-2"></i> Gastronomía Local</h4>
+                        <p class="text-sm text-slate-300">Degustación de carnes al carbón como el chancho a la cruz, acompañamientos de choclo cinteño y embutidos regionales artesanales.</p>
+                    </div>
+                </div>
+                <div class="rounded-2xl overflow-hidden shadow-2xl glass-card p-2">
+                    <img src="https://images.unsplash.com/photo-1543353071-873f17a7a088?auto=format&fit=crop&w=800&q=80" alt="Las Carreras Paisajes" class="w-full h-72 object-cover rounded-xl">
+                </div>
+            </div>
+
+            <!-- Actividades y Atractivos -->
+            <div class="space-y-6">
+                <h3 class="text-2xl font-bold">Actividades y Cosas para Hacer en Las Carreras</h3>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                    <div class="glass-card p-6 rounded-xl space-y-3">
+                        <div class="text-blue-400 text-2xl"><i class="fa-solid fa-route"></i></div>
+                        <h4 class="font-bold text-lg">Circuito de Bodegas de Altura</h4>
+                        <p class="text-slate-300 text-sm">Visita viñedos locales especializados en uvas Moscatel de Alejandría, Tannat y Syrah en medio de un cañón fascinante.</p>
+                    </div>
+                    <div class="glass-card p-6 rounded-xl space-y-3">
+                        <div class="text-blue-400 text-2xl"><i class="fa-solid fa-camera-retro"></i></div>
+                        <h4 class="font-bold text-lg">Turismo Aventura y Cañones</h4>
+                        <p class="text-slate-300 text-sm">Excursiones fotográficas y caminatas por las formaciones geológicas del imponente Cañón de los Cintis.</p>
+                    </div>
+                    <div class="glass-card p-6 rounded-xl space-y-3">
+                        <div class="text-blue-400 text-2xl"><i class="fa-solid fa-cheese"></i></div>
+                        <h4 class="font-bold text-lg">Agroturismo y Sabores</h4>
+                        <p class="text-slate-300 text-sm">Prueba quesos de cabra artesanales, jamones serranos locales y dulces tradicionales de la zona.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- PIE DE PÁGINA -->
+    <footer class="bg-[#0b1120] border-t border-white/[0.08] py-8 mt-16">
+        <div class="max-w-6xl mx-auto px-6 text-center text-slate-400 text-sm space-y-2">
+            <p>&copy; 2026 Rutas del Vino - Valle de Los Cinti (Chuquisaca). Todos los derechos reservados.</p>
+            <p class="text-xs text-blue-400">Camargo • Villa Abecia • Las Carreras</p>
+        </div>
+    </footer>
+
+    <!-- SCRIPT DE NAVEGACIÓN Y MENÚ MÓVIL -->
+    <script>
+        function switchPage(pageId) {
+            // Ocultar todas las secciones
+            document.querySelectorAll('.page-section').forEach(sec => {
+                sec.classList.remove('active');
+            });
+            // Mostrar la seleccionada
+            const target = document.getElementById('page-' + pageId);
+            if (target) {
+                target.classList.add('active');
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+            }
+            // Cerrar menú móvil si está abierto
+            const navMenu = document.getElementById('nav-menu');
+            if (!navMenu.classList.contains('hidden')) {
+                navMenu.classList.add('hidden');
+            }
+        }
+
+        // Toggle Menú Hamburguesa Móvil
+        const menuBtn = document.getElementById('menu-btn');
+        const navMenu = document.getElementById('nav-menu');
+        if (menuBtn && navMenu) {
+            menuBtn.addEventListener('click', () => {
+                navMenu.classList.toggle('hidden');
+                navMenu.classList.toggle('flex');
+            });
+        }
+    </script>
+</body>
+</html>
