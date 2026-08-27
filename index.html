@@ -1,405 +1,5881 @@
 <!DOCTYPE html>
-<html lang="es" class="scroll-smooth">
+<html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Rutas del Vino - Chuquisaca | Los Cintis</title>
-    <!-- Tipografías de Google Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
-    <!-- Tailwind CSS CDN -->
-    <script src="https://cdn.tailwindcss.com"></script>
-    <!-- FontAwesome para Iconos -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    colors: {
-                        darkBase: '#f8fcff',
-                        blueAccent: '#38bdf8',
-                        blueGlow: 'rgba(56, 189, 248, 0.28)',
-                        cardBg: 'rgba(255, 255, 255, 0.16)',
-                    },
-                    fontFamily: {
-                        space: ['Cormorant Garamond', 'serif'],
-                        sora: ['Montserrat', 'sans-serif'],
-                    }
-                }
-            }
-        }
-    </script>
-    <style>
-        :root {
-            --sky: #38bdf8;
-            --sky-light: #bae6fd;
-            --sky-pale: #e0f2fe;
-            --white: #ffffff;
-            --glass: rgba(255, 255, 255, 0.16);
-            --glass-strong: rgba(255, 255, 255, 0.24);
-        }
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-        html { background: #dff4ff; }
+  <title>Valle de Cinti | Feria & Cumbre de Turismo Eco-cultural</title>
 
-        body {
-            font-family: 'Montserrat', sans-serif;
-            color: #ffffff;
-            min-height: 100vh;
-            background:
-                linear-gradient(135deg, rgba(2, 32, 55, 0.52), rgba(14, 116, 144, 0.24)),
-                url('https://images.unsplash.com/photo-1506377247377-2a5b3b417ebb?auto=format&fit=crop&w=2000&q=88') center center / cover fixed no-repeat;
-        }
+  <meta name="description" content="Descubre el Valle de Cinti a través de Camargo, Villa Abecia y Las Carreras. Ruta del vino y singani, naturaleza, cultura, gastronomía, artesanía, bodegas y experiencias de turismo eco-cultural.">
 
-        body::before {
-            content: '';
-            position: fixed;
-            inset: 0;
-            pointer-events: none;
-            background: linear-gradient(to bottom, rgba(255,255,255,.05), rgba(3,45,70,.18));
-            z-index: 0;
-        }
+  <meta name="keywords" content="Valle de Cinti, Camargo, Villa Abecia, Las Carreras, turismo Chuquisaca, Ruta del Vino Bolivia, singani, vinos bolivianos, turismo eco-cultural, Cinti">
 
-        body > * { position: relative; z-index: 1; }
+  <meta name="theme-color" content="#4B1F29">
 
-        h1, h2, h3, h4 {
-            font-family: 'Cormorant Garamond', serif;
-            font-weight: 700;
-            letter-spacing: 0.01em;
-            text-shadow: 0 2px 18px rgba(3, 41, 66, 0.22);
-        }
+  <meta property="og:title" content="Valle de Cinti | Feria & Cumbre de Turismo">
+  <meta property="og:description" content="Tres municipios. Un solo territorio. Descubre rutas, bodegas, patrimonio, productores y experiencias del Valle de Cinti.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://api.rutadelvinobolivia.com/img/wineries/23/f1a0b718-6b35-4132-92b5-49757a3eeaab.jpeg">
 
-        .glass-card {
-            background: linear-gradient(145deg, rgba(255,255,255,.24), rgba(255,255,255,.10));
-            backdrop-filter: blur(18px) saturate(145%);
-            -webkit-backdrop-filter: blur(18px) saturate(145%);
-            border: 1px solid rgba(255,255,255,.42);
-            box-shadow: 0 18px 45px rgba(7, 71, 103, .18), inset 0 1px 0 rgba(255,255,255,.35);
-        }
+  <meta name="twitter:card" content="summary_large_image">
 
-        .glass-card:hover {
-            background: linear-gradient(145deg, rgba(255,255,255,.30), rgba(186,230,253,.14));
-            border-color: rgba(186,230,253,.90) !important;
-            box-shadow: 0 22px 55px rgba(14, 116, 144, .24), inset 0 1px 0 rgba(255,255,255,.45);
-            transform: translateY(-3px);
-        }
+  <!--
+  ================================================================
+  DEMO — FERIA & CUMBRE DE TURISMO ECO-CULTURAL DEL VALLE DE CINTI
 
-        .page-section { display: none; }
-        .page-section.active { display: block; }
+  Base conceptual:
+  - Articulación de Camargo, Villa Abecia y Las Carreras.
+  - Turismo eco-cultural.
+  - Ruta del vino y singani.
+  - Bodegas, atractivos, producción, artesanía y gastronomía.
+  - Participar · Escuchar · Concretar.
+  - La información debe conducir a una acción:
+    conocer → visitar → contactar → comprar.
 
-        header {
-            background: rgba(255,255,255,.14) !important;
-            backdrop-filter: blur(18px) saturate(150%);
-            -webkit-backdrop-filter: blur(18px) saturate(150%);
-            border-bottom: 1px solid rgba(255,255,255,.32) !important;
-            box-shadow: 0 10px 30px rgba(7, 69, 96, .10);
-        }
+  Criterios UX estudiados:
+  - Visit Napa Valley.
+  - La Rioja Turismo.
+  - Mendoza Turismo.
 
-        footer {
-            background: rgba(255,255,255,.12) !important;
-            backdrop-filter: blur(16px);
-            -webkit-backdrop-filter: blur(16px);
-            border-top: 1px solid rgba(255,255,255,.30) !important;
-        }
+  Fotografías utilizadas:
+  - Ruta del Vino Bolivia.
+  - Enlaces comprobados antes de ser incluidos.
+  ================================================================
+  -->
 
-        #nav-menu { background: transparent !important; }
-        @media (max-width: 767px) {
-            #nav-menu {
-                background: rgba(6, 65, 93, .72) !important;
-                backdrop-filter: blur(18px);
-                -webkit-backdrop-filter: blur(18px);
-            }
-        }
+  <!-- TIPOGRAFÍAS -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
-        .text-blue-400, .text-blue-500, .text-blueAccent { color: #7dd3fc !important; }
-        .text-slate-300 { color: rgba(255,255,255,.90) !important; }
-        .text-slate-400 { color: rgba(224,242,254,.88) !important; }
-        .border-blue-500, .border-blue-500\/30 { border-color: rgba(125,211,252,.70) !important; }
-        .bg-blue-500\/10 { background-color: rgba(186,230,253,.16) !important; }
-        .bg-blueAccent { background: linear-gradient(135deg, #ffffff, #bae6fd) !important; color: #075985 !important; }
-        .bg-blueAccent:hover, .hover\:bg-blue-600:hover { background: linear-gradient(135deg, #e0f2fe, #7dd3fc) !important; }
-        .shadow-blue-500\/30 { --tw-shadow-color: rgba(56,189,248,.22) !important; }
-        .selection\:bg-blue-500::selection { background: #7dd3fc !important; color: #082f49 !important; }
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,600&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
 
-        .nav-link { color: rgba(255,255,255,.88) !important; }
-        .nav-link:hover { color: #ffffff !important; text-shadow: 0 0 16px rgba(186,230,253,.8); }
+  <!-- MAPA -->
+  <link
+    rel="stylesheet"
+    href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+  >
 
-        button, a, .glass-card { transition: all .3s ease; }
+  <!-- SEO ESTRUCTURADO -->
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@type":"TouristDestination",
+    "name":"Valle de Cinti",
+    "description":"Territorio eco-cultural integrado por Camargo, Villa Abecia y Las Carreras, con patrimonio vitivinícola, natural, cultural, arqueológico y gastronómico.",
+    "touristType":[
+      "Enoturismo",
+      "Turismo cultural",
+      "Turismo de naturaleza",
+      "Turismo gastronómico",
+      "Turismo rural"
+    ],
+    "containsPlace":[
+      {
+        "@type":"City",
+        "name":"Camargo",
+        "addressRegion":"Chuquisaca",
+        "addressCountry":"BO"
+      },
+      {
+        "@type":"City",
+        "name":"Villa Abecia",
+        "addressRegion":"Chuquisaca",
+        "addressCountry":"BO"
+      },
+      {
+        "@type":"City",
+        "name":"Las Carreras",
+        "addressRegion":"Chuquisaca",
+        "addressCountry":"BO"
+      }
+    ]
+  }
+  </script>
 
-        img { filter: saturate(.92) contrast(1.02); }
-    </style>
+  <style>
+    /* ============================================================
+       01. IDENTIDAD VISUAL
+       ============================================================ */
+
+    :root{
+      /* Vino / identidad territorial */
+      --wine:#4B1F29;
+      --wine-2:#672B38;
+      --wine-dark:#31141B;
+
+      /* Cañón / tierra */
+      --clay:#B55D3F;
+      --clay-dark:#8D432F;
+
+      /* Viñedos / naturaleza */
+      --vine:#244D3A;
+      --vine-2:#356B51;
+
+      /* Sol / producto premium */
+      --gold:#C8A35A;
+      --gold-soft:#E4C98E;
+
+      /* Fondos */
+      --cream:#F5EFE5;
+      --paper:#FFFDF8;
+
+      /* Texto */
+      --ink:#1D231F;
+      --muted:#68716B;
+
+      --line:rgba(29,35,31,.13);
+
+      --serif:"Cormorant Garamond",Georgia,serif;
+      --sans:"Manrope",Arial,sans-serif;
+
+      --radius:28px;
+      --radius-sm:20px;
+
+      --shadow:0 24px 75px rgba(50,25,25,.14);
+      --shadow-soft:0 16px 45px rgba(50,25,25,.09);
+    }
+
+    *{
+      box-sizing:border-box;
+    }
+
+    html{
+      scroll-behavior:smooth;
+    }
+
+    body{
+      margin:0;
+      font-family:var(--sans);
+      background:var(--paper);
+      color:var(--ink);
+      overflow-x:hidden;
+    }
+
+    body.menu-open{
+      overflow:hidden;
+    }
+
+    img{
+      display:block;
+      max-width:100%;
+    }
+
+    button,
+    input{
+      font:inherit;
+    }
+
+    button{
+      cursor:pointer;
+    }
+
+    a{
+      color:inherit;
+      text-decoration:none;
+    }
+
+    svg{
+      display:block;
+    }
+
+    ::selection{
+      background:var(--gold);
+      color:var(--wine);
+    }
+
+    h1,
+    h2,
+    h3,
+    h4{
+      margin:0;
+      font-family:var(--serif);
+      font-weight:600;
+    }
+
+    p{
+      margin:0;
+    }
+
+    /* ============================================================
+       02. UTILIDADES
+       ============================================================ */
+
+    .page{
+      display:none;
+      min-height:100vh;
+      animation:pageIn .5s ease;
+    }
+
+    .page.active{
+      display:block;
+    }
+
+    @keyframes pageIn{
+      from{
+        opacity:0;
+        transform:translateY(8px);
+      }
+      to{
+        opacity:1;
+        transform:none;
+      }
+    }
+
+    .wrap{
+      width:min(1260px,100%);
+      margin:auto;
+    }
+
+    .section{
+      padding:100px 6vw;
+    }
+
+    .section.compact{
+      padding-top:70px;
+      padding-bottom:70px;
+    }
+
+    .section-head{
+      display:grid;
+      grid-template-columns:.95fr 1.05fr;
+      gap:75px;
+      align-items:end;
+      margin-bottom:50px;
+    }
+
+    .section-head h2{
+      margin-top:14px;
+      color:var(--wine);
+      font-size:clamp(48px,6.5vw,82px);
+      line-height:.88;
+      letter-spacing:-2px;
+    }
+
+    .section-head p{
+      max-width:600px;
+      color:var(--muted);
+      font-size:13px;
+      line-height:1.9;
+    }
+
+    .kicker{
+      display:inline-flex;
+      align-items:center;
+      gap:10px;
+      font-size:9px;
+      font-weight:700;
+      letter-spacing:3px;
+      text-transform:uppercase;
+      color:var(--clay-dark);
+    }
+
+    .kicker::before{
+      content:"";
+      width:32px;
+      height:1px;
+      background:currentColor;
+    }
+
+    .btn{
+      border:0;
+      border-radius:999px;
+      padding:14px 21px;
+      display:inline-flex;
+      justify-content:center;
+      align-items:center;
+      gap:9px;
+      font-size:10.5px;
+      font-weight:700;
+      transition:.25s ease;
+    }
+
+    .btn svg{
+      width:15px;
+      height:15px;
+    }
+
+    .btn-primary{
+      background:var(--gold);
+      color:#2C2116;
+    }
+
+    .btn-primary:hover{
+      background:#D9B96E;
+      transform:translateY(-2px);
+    }
+
+    .btn-wine{
+      background:var(--wine);
+      color:white;
+    }
+
+    .btn-wine:hover{
+      background:var(--wine-2);
+      transform:translateY(-2px);
+    }
+
+    .btn-light{
+      background:rgba(255,255,255,.12);
+      color:white;
+      border:1px solid rgba(255,255,255,.35);
+      backdrop-filter:blur(12px);
+    }
+
+    .btn-light:hover{
+      background:white;
+      color:var(--wine);
+    }
+
+    .reveal{
+      opacity:0;
+      transform:translateY(24px);
+      transition:.68s ease;
+    }
+
+    .reveal.in{
+      opacity:1;
+      transform:none;
+    }
+
+    /* ============================================================
+       03. ICONOS SVG
+       ============================================================ */
+
+    .svg-library{
+      width:0;
+      height:0;
+      position:absolute;
+      overflow:hidden;
+    }
+
+    /* ============================================================
+       04. HEADER
+       ============================================================ */
+
+    .site-header{
+      position:fixed;
+      top:0;
+      left:0;
+      right:0;
+      z-index:150;
+      padding:16px 4vw;
+      transition:.3s ease;
+    }
+
+    .site-header.scrolled{
+      padding-top:10px;
+      padding-bottom:10px;
+      background:rgba(255,253,248,.95);
+      backdrop-filter:blur(18px);
+      border-bottom:1px solid var(--line);
+    }
+
+    .nav{
+      width:min(1420px,100%);
+      margin:auto;
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:20px;
+    }
+
+    .brand{
+      border:0;
+      padding:0;
+      background:none;
+      display:flex;
+      align-items:center;
+      gap:13px;
+      text-align:left;
+      color:white;
+    }
+
+    .brand-mark{
+      width:52px;
+      height:52px;
+      flex:0 0 52px;
+      border-radius:50%;
+      display:grid;
+      place-items:center;
+      background:rgba(255,255,255,.11);
+      border:1px solid rgba(255,255,255,.4);
+      backdrop-filter:blur(10px);
+    }
+
+    .brand-mark svg{
+      width:27px;
+      height:27px;
+    }
+
+    .brand strong{
+      display:block;
+      font-family:var(--serif);
+      font-size:24px;
+      line-height:.9;
+    }
+
+    .brand small{
+      display:block;
+      margin-top:6px;
+      font-size:7.5px;
+      font-weight:700;
+      letter-spacing:2.2px;
+      text-transform:uppercase;
+      opacity:.8;
+    }
+
+    .site-header.scrolled .brand{
+      color:var(--wine);
+    }
+
+    .site-header.scrolled .brand-mark{
+      background:var(--cream);
+      border-color:var(--line);
+    }
+
+    .nav-links{
+      display:flex;
+      align-items:center;
+      gap:4px;
+      padding:5px;
+      border-radius:999px;
+      border:1px solid rgba(255,255,255,.18);
+      background:rgba(28,15,18,.33);
+      backdrop-filter:blur(15px);
+    }
+
+    .nav-link{
+      border:0;
+      border-radius:999px;
+      padding:11px 15px;
+      background:none;
+      color:white;
+      font-size:10.5px;
+      font-weight:700;
+      white-space:nowrap;
+      transition:.22s ease;
+    }
+
+    .nav-link:hover,
+    .nav-link.active{
+      background:var(--gold);
+      color:#2A2116;
+    }
+
+    .site-header.scrolled .nav-links{
+      background:white;
+      border-color:var(--line);
+    }
+
+    .site-header.scrolled .nav-link{
+      color:var(--wine);
+    }
+
+    .site-header.scrolled .nav-link.active{
+      color:#2A2116;
+    }
+
+    .menu-btn{
+      display:none;
+      width:46px;
+      height:46px;
+      border-radius:50%;
+      border:1px solid rgba(255,255,255,.4);
+      background:rgba(35,18,22,.6);
+      color:white;
+      align-items:center;
+      justify-content:center;
+    }
+
+    .menu-btn svg{
+      width:21px;
+      height:21px;
+    }
+
+    .site-header.scrolled .menu-btn{
+      background:var(--wine);
+      color:white;
+      border-color:transparent;
+    }
+
+    /* ============================================================
+       05. HERO INICIO
+       ============================================================ */
+
+    .hero{
+      position:relative;
+      min-height:100svh;
+      padding:145px 6vw 75px;
+      display:flex;
+      align-items:flex-end;
+      overflow:hidden;
+      color:white;
+
+      background:
+        linear-gradient(
+          90deg,
+          rgba(48,18,26,.93) 0%,
+          rgba(48,18,26,.74) 42%,
+          rgba(33,31,24,.39) 73%,
+          rgba(33,31,24,.28) 100%
+        ),
+        linear-gradient(
+          0deg,
+          rgba(30,18,20,.55),
+          transparent 55%
+        ),
+        url("https://api.rutadelvinobolivia.com/img/wineries/23/f1a0b718-6b35-4132-92b5-49757a3eeaab.jpeg")
+        center/cover;
+    }
+
+    .hero::after{
+      content:"";
+      position:absolute;
+      left:0;
+      right:0;
+      bottom:-1px;
+      height:110px;
+      background:linear-gradient(0deg,var(--paper),transparent);
+      pointer-events:none;
+    }
+
+    .hero-copy{
+      position:relative;
+      z-index:3;
+      width:min(870px,94%);
+      padding-bottom:27px;
+    }
+
+    .hero-eyebrow{
+      display:flex;
+      align-items:center;
+      gap:11px;
+      color:var(--gold-soft);
+      font-size:9px;
+      font-weight:700;
+      letter-spacing:3px;
+      text-transform:uppercase;
+    }
+
+    .hero-eyebrow::before{
+      content:"";
+      width:38px;
+      height:1px;
+      background:currentColor;
+    }
+
+    .hero h1{
+      max-width:850px;
+      margin:26px 0 27px;
+      font-size:clamp(67px,9vw,138px);
+      line-height:.77;
+      letter-spacing:-4px;
+    }
+
+    .hero h1 em{
+      display:block;
+      color:var(--gold-soft);
+      font-style:italic;
+    }
+
+    .hero p{
+      max-width:720px;
+      color:rgba(255,255,255,.88);
+      font-size:14px;
+      line-height:1.85;
+    }
+
+    .hero-actions{
+      margin-top:27px;
+      display:flex;
+      flex-wrap:wrap;
+      gap:10px;
+    }
+
+    .hero-meta{
+      position:absolute;
+      z-index:4;
+      right:6vw;
+      bottom:105px;
+      display:grid;
+      gap:9px;
+    }
+
+    .hero-meta-card{
+      width:165px;
+      padding:16px 18px;
+      border-radius:19px;
+      background:rgba(40,18,23,.42);
+      border:1px solid rgba(255,255,255,.22);
+      backdrop-filter:blur(13px);
+    }
+
+    .hero-meta-card strong{
+      display:block;
+      font-family:var(--serif);
+      color:var(--gold-soft);
+      font-size:25px;
+      line-height:1;
+    }
+
+    .hero-meta-card span{
+      display:block;
+      margin-top:4px;
+      color:rgba(255,255,255,.76);
+      font-size:8px;
+      font-weight:700;
+      letter-spacing:1px;
+      text-transform:uppercase;
+    }
+
+    /* ============================================================
+       06. STRIP
+       ============================================================ */
+
+    .event-strip{
+      position:relative;
+      z-index:5;
+      padding:0 6vw;
+      margin-top:-25px;
+    }
+
+    .event-strip-inner{
+      width:min(1260px,100%);
+      margin:auto;
+      background:white;
+      border:1px solid var(--line);
+      box-shadow:var(--shadow-soft);
+      border-radius:24px;
+      display:grid;
+      grid-template-columns:1.25fr repeat(3,1fr);
+      overflow:hidden;
+    }
+
+    .event-strip-cell{
+      min-height:135px;
+      padding:24px;
+      display:flex;
+      justify-content:center;
+      flex-direction:column;
+      border-right:1px solid var(--line);
+    }
+
+    .event-strip-cell:last-child{
+      border-right:0;
+    }
+
+    .event-strip-cell .label{
+      color:var(--clay-dark);
+      font-size:7.5px;
+      font-weight:700;
+      letter-spacing:2px;
+      text-transform:uppercase;
+    }
+
+    .event-strip-cell strong{
+      margin-top:7px;
+      color:var(--wine);
+      font-family:var(--serif);
+      font-size:25px;
+      line-height:1;
+    }
+
+    .event-strip-cell p{
+      margin-top:7px;
+      color:var(--muted);
+      font-size:9px;
+      line-height:1.55;
+    }
+
+    /* ============================================================
+       07. MUNICIPIOS HOME
+       ============================================================ */
+
+    .municipality-grid{
+      display:grid;
+      grid-template-columns:repeat(3,1fr);
+      gap:18px;
+    }
+
+    .municipality-card{
+      position:relative;
+      min-height:500px;
+      overflow:hidden;
+      border:0;
+      border-radius:var(--radius);
+      padding:0;
+      background:#ddd;
+      text-align:left;
+      box-shadow:var(--shadow-soft);
+    }
+
+    .municipality-card img{
+      position:absolute;
+      inset:0;
+      width:100%;
+      height:100%;
+      object-fit:cover;
+      transition:transform .65s ease;
+    }
+
+    .municipality-card::after{
+      content:"";
+      position:absolute;
+      inset:0;
+      background:linear-gradient(
+        0deg,
+        rgba(36,15,21,.94),
+        rgba(36,15,21,.05) 67%
+      );
+    }
+
+    .municipality-card:hover img{
+      transform:scale(1.055);
+    }
+
+    .municipality-content{
+      position:absolute;
+      z-index:3;
+      left:27px;
+      right:27px;
+      bottom:27px;
+      color:white;
+    }
+
+    .municipality-number{
+      display:flex;
+      align-items:center;
+      gap:10px;
+      color:var(--gold-soft);
+      font-size:8px;
+      font-weight:700;
+      letter-spacing:2px;
+      text-transform:uppercase;
+    }
+
+    .municipality-number::after{
+      content:"";
+      height:1px;
+      flex:1;
+      background:rgba(255,255,255,.35);
+    }
+
+    .municipality-content h3{
+      margin:10px 0;
+      font-size:42px;
+      line-height:.94;
+    }
+
+    .municipality-content p{
+      color:rgba(255,255,255,.72);
+      font-size:10.5px;
+      line-height:1.7;
+    }
+
+    /* ============================================================
+       08. PROPÓSITO
+       ============================================================ */
+
+    .purpose{
+      min-height:680px;
+      display:grid;
+      grid-template-columns:1.05fr .95fr;
+      background:var(--wine);
+      color:white;
+    }
+
+    .purpose-image{
+      min-height:680px;
+
+      background:
+        linear-gradient(
+          90deg,
+          rgba(75,31,41,.03),
+          rgba(75,31,41,.17)
+        ),
+        url("https://api.rutadelvinobolivia.com/img/attractives/67/ffd572a2-2c90-46f1-bd41-03c91f12f18b.jpg")
+        center/cover;
+    }
+
+    .purpose-copy{
+      padding:75px 8vw 75px 65px;
+      display:flex;
+      justify-content:center;
+      flex-direction:column;
+    }
+
+    .purpose-copy .kicker{
+      color:var(--gold-soft);
+    }
+
+    .purpose-copy h2{
+      margin:18px 0 25px;
+      max-width:590px;
+      font-size:clamp(48px,6vw,75px);
+      line-height:.9;
+    }
+
+    .purpose-copy>p{
+      max-width:530px;
+      color:rgba(255,255,255,.7);
+      font-size:12.5px;
+      line-height:1.85;
+    }
+
+    .purpose-list{
+      margin-top:25px;
+      display:grid;
+    }
+
+    .purpose-item{
+      display:grid;
+      grid-template-columns:44px 1fr;
+      gap:13px;
+      padding:15px 0;
+      border-bottom:1px solid rgba(255,255,255,.12);
+    }
+
+    .purpose-icon{
+      width:42px;
+      height:42px;
+      border-radius:50%;
+      display:grid;
+      place-items:center;
+      background:rgba(255,255,255,.08);
+      color:var(--gold-soft);
+    }
+
+    .purpose-icon svg{
+      width:19px;
+      height:19px;
+    }
+
+    .purpose-item strong{
+      display:block;
+      font-size:11px;
+    }
+
+    .purpose-item span{
+      display:block;
+      margin-top:4px;
+      color:rgba(255,255,255,.56);
+      font-size:9.5px;
+      line-height:1.55;
+    }
+
+    /* ============================================================
+       09. CARRUSEL
+       ============================================================ */
+
+    .carousel-wrap{
+      position:relative;
+      overflow:hidden;
+      border-radius:30px;
+      background:var(--cream);
+      box-shadow:var(--shadow);
+    }
+
+    .carousel{
+      display:flex;
+      transition:transform .65s cubic-bezier(.22,.75,.2,1);
+    }
+
+    .slide{
+      min-width:100%;
+      height:610px;
+      position:relative;
+    }
+
+    .slide img{
+      width:100%;
+      height:100%;
+      object-fit:cover;
+    }
+
+    .slide::after{
+      content:"";
+      position:absolute;
+      inset:0;
+      background:linear-gradient(
+        0deg,
+        rgba(32,15,19,.88),
+        transparent 60%
+      );
+    }
+
+    .slide-caption{
+      position:absolute;
+      z-index:3;
+      left:40px;
+      right:40px;
+      bottom:38px;
+      color:white;
+    }
+
+    .slide-caption span{
+      color:var(--gold-soft);
+      font-size:8px;
+      font-weight:700;
+      letter-spacing:2.5px;
+      text-transform:uppercase;
+    }
+
+    .slide-caption h3{
+      margin:8px 0;
+      font-size:47px;
+      line-height:.96;
+    }
+
+    .slide-caption p{
+      max-width:580px;
+      color:rgba(255,255,255,.72);
+      font-size:10.5px;
+      line-height:1.6;
+    }
+
+    .carousel-btn{
+      position:absolute;
+      z-index:5;
+      top:50%;
+      transform:translateY(-50%);
+      width:48px;
+      height:48px;
+      border-radius:50%;
+      border:1px solid rgba(255,255,255,.35);
+      background:rgba(39,18,22,.45);
+      color:white;
+      backdrop-filter:blur(10px);
+      display:grid;
+      place-items:center;
+    }
+
+    .carousel-btn svg{
+      width:18px;
+      height:18px;
+    }
+
+    .carousel-btn.prev{
+      left:18px;
+    }
+
+    .carousel-btn.next{
+      right:18px;
+    }
+
+    .carousel-dots{
+      position:absolute;
+      z-index:6;
+      left:50%;
+      bottom:18px;
+      transform:translateX(-50%);
+      display:flex;
+      gap:7px;
+    }
+
+    .carousel-dot{
+      width:7px;
+      height:7px;
+      padding:0;
+      border:0;
+      border-radius:50%;
+      background:rgba(255,255,255,.45);
+    }
+
+    .carousel-dot.active{
+      width:24px;
+      border-radius:999px;
+      background:var(--gold);
+    }
+
+    /* ============================================================
+       10. HERO PÁGINAS INTERNAS
+       ============================================================ */
+
+    .inner-hero{
+      min-height:70svh;
+      position:relative;
+      padding:150px 6vw 65px;
+      display:flex;
+      align-items:flex-end;
+      color:white;
+      background-size:cover;
+      background-position:center;
+    }
+
+    .inner-hero::after{
+      content:"";
+      position:absolute;
+      inset:0;
+      background:
+        linear-gradient(
+          90deg,
+          rgba(48,18,26,.9),
+          rgba(48,18,26,.31)
+        ),
+        linear-gradient(
+          0deg,
+          rgba(32,18,20,.48),
+          transparent
+        );
+    }
+
+    .inner-copy{
+      position:relative;
+      z-index:3;
+      width:min(850px,100%);
+    }
+
+    .inner-copy h1{
+      margin:18px 0 20px;
+      font-size:clamp(60px,8.5vw,115px);
+      line-height:.8;
+      letter-spacing:-3px;
+    }
+
+    .inner-copy p{
+      max-width:680px;
+      color:rgba(255,255,255,.82);
+      font-size:13px;
+      line-height:1.82;
+    }
+
+    .route-hero{
+      background-image:url("https://api.rutadelvinobolivia.com/img/attractives/58/93bc40d6-0abb-478d-902d-68473868222d.png");
+    }
+
+    .municipios-hero{
+      background-image:url("https://api.rutadelvinobolivia.com/img/attractives/57/89c7323c-11de-43b5-80a3-d5fab2bdb5cd.jpg");
+    }
+
+    .feria-hero{
+      background-image:url("https://api.rutadelvinobolivia.com/img/wineries/23/f1a0b718-6b35-4132-92b5-49757a3eeaab.jpeg");
+    }
+
+    .plan-hero{
+      background-image:url("https://api.rutadelvinobolivia.com/img/attractives/70/93a925b6-f6a6-49ba-bb99-c246629c75c5.jpg");
+    }
+
+    /* ============================================================
+       11. RUTA
+       ============================================================ */
+
+    .route-layout{
+      display:grid;
+      grid-template-columns:.84fr 1.16fr;
+      gap:25px;
+      align-items:stretch;
+    }
+
+    .route-info{
+      border-radius:28px;
+      padding:38px;
+      background:var(--wine);
+      color:white;
+    }
+
+    .route-info h3{
+      font-size:43px;
+      line-height:.95;
+    }
+
+    .route-info>p{
+      margin-top:15px;
+      color:rgba(255,255,255,.63);
+      font-size:11px;
+      line-height:1.75;
+    }
+
+    .route-stop{
+      margin-top:22px;
+      display:grid;
+      grid-template-columns:47px 1fr 38px;
+      align-items:center;
+      gap:13px;
+      padding-bottom:17px;
+      border-bottom:1px solid rgba(255,255,255,.12);
+    }
+
+    .route-num{
+      width:45px;
+      height:45px;
+      border-radius:50%;
+      display:grid;
+      place-items:center;
+      background:rgba(255,255,255,.08);
+      color:var(--gold-soft);
+      font-family:var(--serif);
+      font-size:21px;
+    }
+
+    .route-stop strong{
+      display:block;
+      font-size:11px;
+    }
+
+    .route-stop span{
+      display:block;
+      margin-top:3px;
+      color:rgba(255,255,255,.53);
+      font-size:9px;
+      line-height:1.5;
+    }
+
+    .map-focus{
+      width:36px;
+      height:36px;
+      border:0;
+      border-radius:50%;
+      display:grid;
+      place-items:center;
+      background:rgba(255,255,255,.1);
+      color:white;
+    }
+
+    .map-focus svg{
+      width:15px;
+      height:15px;
+    }
+
+    #routeMap{
+      min-height:610px;
+      border-radius:28px;
+      overflow:hidden;
+      border:1px solid var(--line);
+      background:var(--cream);
+      z-index:1;
+    }
+
+    .leaflet-popup-content-wrapper{
+      border-radius:15px;
+      font-family:var(--sans);
+    }
+
+    .map-popup h4{
+      margin:0 0 4px;
+      color:var(--wine);
+      font-family:var(--serif);
+      font-size:22px;
+    }
+
+    .map-popup p{
+      color:var(--muted);
+      font-size:10px;
+      line-height:1.55;
+    }
+
+    /* ============================================================
+       12. MUNICIPIOS DETALLE
+       ============================================================ */
+
+    .municipal-detail{
+      min-height:620px;
+      display:grid;
+      grid-template-columns:1fr 1fr;
+    }
+
+    .municipal-detail:nth-child(even) .municipal-photo{
+      order:2;
+    }
+
+    .municipal-photo{
+      min-height:620px;
+      background-size:cover;
+      background-position:center;
+    }
+
+    .municipal-copy{
+      padding:70px 7vw;
+      display:flex;
+      justify-content:center;
+      flex-direction:column;
+    }
+
+    .municipal-copy .city-num{
+      color:var(--clay-dark);
+      font-size:9px;
+      font-weight:700;
+      letter-spacing:2.5px;
+      text-transform:uppercase;
+    }
+
+    .municipal-copy h2{
+      margin:13px 0 20px;
+      color:var(--wine);
+      font-size:clamp(50px,6vw,75px);
+      line-height:.9;
+    }
+
+    .municipal-copy>p{
+      max-width:530px;
+      color:var(--muted);
+      font-size:12px;
+      line-height:1.85;
+    }
+
+    .mini-tags{
+      margin:22px 0;
+      display:flex;
+      flex-wrap:wrap;
+      gap:8px;
+    }
+
+    .mini-tag{
+      padding:8px 11px;
+      border-radius:999px;
+      background:var(--cream);
+      color:var(--wine);
+      font-size:8.5px;
+      font-weight:700;
+    }
+
+    .municipal-links{
+      display:flex;
+      flex-wrap:wrap;
+      gap:9px;
+    }
+
+    /* ============================================================
+       13. FERIA
+       ============================================================ */
+
+    .fair-grid{
+      display:grid;
+      grid-template-columns:repeat(4,1fr);
+      gap:14px;
+    }
+
+    .fair-card{
+      min-height:275px;
+      padding:28px;
+      border-radius:24px;
+      border:1px solid var(--line);
+      background:white;
+      display:flex;
+      flex-direction:column;
+      justify-content:space-between;
+      transition:.22s ease;
+    }
+
+    .fair-card:hover{
+      transform:translateY(-4px);
+      box-shadow:var(--shadow-soft);
+    }
+
+    .fair-icon{
+      width:48px;
+      height:48px;
+      border-radius:50%;
+      display:grid;
+      place-items:center;
+      background:var(--cream);
+      color:var(--wine);
+    }
+
+    .fair-icon svg{
+      width:21px;
+      height:21px;
+    }
+
+    .fair-card h3{
+      margin:22px 0 9px;
+      color:var(--wine);
+      font-size:31px;
+      line-height:.98;
+    }
+
+    .fair-card p{
+      color:var(--muted);
+      font-size:10px;
+      line-height:1.7;
+    }
+
+    /* ============================================================
+       14. CUMBRE
+       ============================================================ */
+
+    .summit-grid{
+      display:grid;
+      grid-template-columns:repeat(2,1fr);
+      gap:16px;
+    }
+
+    .summit-card{
+      padding:31px;
+      border-radius:25px;
+      border:1px solid var(--line);
+      background:var(--cream);
+    }
+
+    .summit-card.featured{
+      background:var(--wine);
+      color:white;
+      border-color:transparent;
+    }
+
+    .summit-topic{
+      color:var(--clay-dark);
+      font-size:8px;
+      font-weight:700;
+      letter-spacing:2px;
+      text-transform:uppercase;
+    }
+
+    .summit-card.featured .summit-topic{
+      color:var(--gold-soft);
+    }
+
+    .summit-card h3{
+      margin:13px 0 10px;
+      color:var(--wine);
+      font-size:34px;
+      line-height:1;
+    }
+
+    .summit-card.featured h3{
+      color:white;
+    }
+
+    .summit-card p{
+      color:var(--muted);
+      font-size:10.5px;
+      line-height:1.7;
+    }
+
+    .summit-card.featured p{
+      color:rgba(255,255,255,.64);
+    }
+
+    /* ============================================================
+       15. DIRECTORIO
+       ============================================================ */
+
+    .directory-tools{
+      margin-bottom:22px;
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:10px;
+      flex-wrap:wrap;
+    }
+
+    .filters{
+      display:flex;
+      gap:8px;
+      flex-wrap:wrap;
+    }
+
+    .filter-btn{
+      padding:9px 13px;
+      border-radius:999px;
+      border:1px solid var(--line);
+      background:white;
+      color:var(--wine);
+      font-size:9px;
+      font-weight:700;
+    }
+
+    .filter-btn.active{
+      background:var(--wine);
+      border-color:var(--wine);
+      color:white;
+    }
+
+    .directory-search{
+      position:relative;
+      min-width:270px;
+      flex:0 1 350px;
+    }
+
+    .directory-search input{
+      width:100%;
+      outline:0;
+      border:1px solid var(--line);
+      border-radius:999px;
+      padding:11px 42px 11px 16px;
+      background:white;
+      color:var(--ink);
+      font-size:10px;
+    }
+
+    .directory-search svg{
+      width:15px;
+      height:15px;
+      position:absolute;
+      top:50%;
+      right:15px;
+      transform:translateY(-50%);
+      color:var(--muted);
+    }
+
+    .directory-grid{
+      display:grid;
+      grid-template-columns:repeat(3,1fr);
+      gap:16px;
+    }
+
+    .directory-card{
+      overflow:hidden;
+      border-radius:24px;
+      border:1px solid var(--line);
+      background:white;
+      display:flex;
+      flex-direction:column;
+      transition:.22s ease;
+    }
+
+    .directory-card[hidden]{
+      display:none!important;
+    }
+
+    .directory-card:hover{
+      transform:translateY(-3px);
+      box-shadow:var(--shadow-soft);
+    }
+
+    .directory-img{
+      position:relative;
+      height:215px;
+      overflow:hidden;
+      background:var(--cream);
+    }
+
+    .directory-img img{
+      width:100%;
+      height:100%;
+      object-fit:cover;
+      transition:.4s ease;
+    }
+
+    .directory-card:hover img{
+      transform:scale(1.04);
+    }
+
+    .directory-badge{
+      position:absolute;
+      top:13px;
+      left:13px;
+      padding:7px 10px;
+      border-radius:999px;
+      background:rgba(255,255,255,.91);
+      color:var(--wine);
+      backdrop-filter:blur(7px);
+      font-size:8px;
+      font-weight:700;
+    }
+
+    .directory-body{
+      flex:1;
+      padding:22px;
+      display:flex;
+      flex-direction:column;
+    }
+
+    .directory-body .city{
+      color:var(--clay-dark);
+      font-size:8px;
+      font-weight:700;
+      letter-spacing:1.8px;
+      text-transform:uppercase;
+    }
+
+    .directory-body h3{
+      margin:8px 0;
+      color:var(--wine);
+      font-size:29px;
+      line-height:1;
+    }
+
+    .directory-body p{
+      margin-bottom:18px;
+      color:var(--muted);
+      font-size:10px;
+      line-height:1.65;
+    }
+
+    .directory-body a{
+      margin-top:auto;
+      display:inline-flex;
+      align-items:center;
+      gap:7px;
+      color:var(--wine);
+      font-size:9px;
+      font-weight:700;
+    }
+
+    .directory-body a svg{
+      width:14px;
+      height:14px;
+    }
+
+    .empty-state{
+      display:none;
+      padding:34px;
+      border-radius:22px;
+      border:1px dashed var(--line);
+      color:var(--muted);
+      text-align:center;
+      font-size:11px;
+    }
+
+    .empty-state.show{
+      display:block;
+    }
+
+    /* ============================================================
+       16. PLANIFICA
+       ============================================================ */
+
+    .plan-grid{
+      display:grid;
+      grid-template-columns:1fr 1fr;
+      gap:18px;
+    }
+
+    .plan-card{
+      padding:34px;
+      border-radius:27px;
+      border:1px solid var(--line);
+      background:var(--cream);
+    }
+
+    .plan-card.dark{
+      background:var(--vine);
+      border-color:transparent;
+      color:white;
+    }
+
+    .plan-card h3{
+      margin-bottom:20px;
+      color:var(--wine);
+      font-size:35px;
+    }
+
+    .plan-card.dark h3{
+      color:white;
+    }
+
+    .plan-row{
+      margin:15px 0;
+      display:grid;
+      grid-template-columns:30px 1fr;
+      gap:12px;
+    }
+
+    .plan-row svg{
+      width:17px;
+      height:17px;
+      margin-top:2px;
+      color:var(--gold);
+    }
+
+    .plan-row strong{
+      display:block;
+      font-size:11px;
+    }
+
+    .plan-row span{
+      display:block;
+      margin-top:3px;
+      color:var(--muted);
+      font-size:9.5px;
+      line-height:1.6;
+    }
+
+    .plan-card.dark .plan-row span{
+      color:rgba(255,255,255,.58);
+    }
+
+    /* ============================================================
+       17. CONTACTO
+       ============================================================ */
+
+    .contact-panel{
+      padding:48px;
+      border-radius:30px;
+      background:var(--wine);
+      color:white;
+      display:grid;
+      grid-template-columns:1fr .9fr;
+      gap:45px;
+      align-items:center;
+    }
+
+    .contact-panel h2{
+      margin:14px 0 18px;
+      font-size:clamp(48px,6vw,72px);
+      line-height:.9;
+    }
+
+    .contact-panel>div>p{
+      max-width:550px;
+      color:rgba(255,255,255,.65);
+      font-size:11px;
+      line-height:1.8;
+    }
+
+    .contact-actions{
+      margin-top:22px;
+      display:flex;
+      flex-wrap:wrap;
+      gap:9px;
+    }
+
+    .contact-box{
+      padding:28px;
+      border-radius:24px;
+      border:1px solid rgba(255,255,255,.17);
+      background:rgba(255,255,255,.06);
+    }
+
+    .contact-box>strong{
+      display:block;
+      color:var(--gold-soft);
+      font-family:var(--serif);
+      font-size:28px;
+    }
+
+    .contact-box>p{
+      margin-top:6px;
+      color:rgba(255,255,255,.58);
+      font-size:10px;
+      line-height:1.6;
+    }
+
+    .contact-links{
+      margin-top:18px;
+      display:grid;
+      gap:9px;
+    }
+
+    .contact-links a{
+      padding:12px 14px;
+      border-radius:14px;
+      border:1px solid rgba(255,255,255,.17);
+      background:rgba(255,255,255,.05);
+      color:white;
+      font-size:9.5px;
+      font-weight:700;
+    }
+
+    .contact-links a:hover{
+      background:rgba(255,255,255,.12);
+    }
+
+    /* ============================================================
+       18. FOOTER
+       ============================================================ */
+
+    footer{
+      padding:65px 6vw 28px;
+      background:#20171A;
+      color:white;
+    }
+
+    .footer-grid{
+      width:min(1260px,100%);
+      margin:auto;
+      padding-bottom:45px;
+      display:grid;
+      grid-template-columns:1.25fr .65fr .65fr .75fr;
+      gap:45px;
+    }
+
+    .footer-brand{
+      display:flex;
+      align-items:center;
+      gap:14px;
+    }
+
+    .footer-brand h3{
+      font-size:34px;
+    }
+
+    .footer-grid p{
+      max-width:430px;
+      margin-top:13px;
+      color:rgba(255,255,255,.53);
+      font-size:10px;
+      line-height:1.8;
+    }
+
+    .footer-col strong{
+      display:block;
+      margin-bottom:10px;
+      color:var(--gold-soft);
+      font-size:8px;
+      letter-spacing:2px;
+      text-transform:uppercase;
+    }
+
+    .footer-col button,
+    .footer-col a{
+      display:block;
+      padding:6px 0;
+      border:0;
+      background:none;
+      color:rgba(255,255,255,.66);
+      font-size:9.5px;
+      text-align:left;
+    }
+
+    .footer-col button:hover,
+    .footer-col a:hover{
+      color:white;
+    }
+
+    .footer-copy{
+      width:min(1260px,100%);
+      margin:auto;
+      padding-top:21px;
+      border-top:1px solid rgba(255,255,255,.1);
+      display:flex;
+      justify-content:space-between;
+      gap:20px;
+      color:rgba(255,255,255,.36);
+      font-size:8px;
+    }
+
+    /* ============================================================
+       19. STICKY CTA / TOAST
+       ============================================================ */
+
+    .sticky-cta{
+      position:fixed;
+      right:20px;
+      bottom:20px;
+      z-index:100;
+      padding:13px 18px;
+      border:0;
+      border-radius:999px;
+      background:var(--gold);
+      color:#2B2015;
+      display:flex;
+      align-items:center;
+      gap:8px;
+      font-size:9.5px;
+      font-weight:800;
+      box-shadow:0 14px 40px rgba(70,43,20,.24);
+    }
+
+    .sticky-cta svg{
+      width:15px;
+      height:15px;
+    }
+
+    .toast{
+      position:fixed;
+      z-index:800;
+      left:50%;
+      bottom:22px;
+      transform:translate(-50%,110px);
+      opacity:0;
+      pointer-events:none;
+
+      padding:12px 18px;
+      border-radius:999px;
+      background:#171B18;
+      color:white;
+      box-shadow:0 18px 50px rgba(0,0,0,.25);
+
+      font-size:9.5px;
+      font-weight:700;
+      transition:.28s ease;
+    }
+
+    .toast.show{
+      transform:translate(-50%,0);
+      opacity:1;
+    }
+
+    /* ============================================================
+       20. FALLBACK PARA IMÁGENES
+       ============================================================ */
+
+    .img-fallback{
+      background:
+        radial-gradient(circle at 75% 20%,rgba(200,163,90,.25),transparent 28%),
+        linear-gradient(135deg,var(--wine),var(--vine))!important;
+    }
+
+    /* ============================================================
+       21. RESPONSIVE TABLET
+       ============================================================ */
+
+    @media(max-width:1080px){
+
+      .nav-links{
+        display:none;
+      }
+
+      .menu-btn{
+        display:flex;
+        position:relative;
+        z-index:190;
+      }
+
+      .brand{
+        position:relative;
+        z-index:190;
+      }
+
+      .nav-links.mobile{
+        display:flex!important;
+        position:fixed;
+        inset:0;
+        z-index:180;
+
+        width:100%;
+        height:100svh;
+
+        padding:105px 22px 40px;
+
+        flex-direction:column;
+        justify-content:center;
+        align-items:stretch;
+        gap:9px;
+
+        border:0;
+        border-radius:0;
+
+        background:
+          radial-gradient(
+            circle at 82% 12%,
+            rgba(200,163,90,.13),
+            transparent 28%
+          ),
+          linear-gradient(
+            180deg,
+            #4B1F29,
+            #30151C
+          );
+
+        backdrop-filter:none;
+      }
+
+      .nav-links.mobile .nav-link{
+        width:100%;
+        min-height:54px;
+        padding:13px 20px;
+
+        border:1px solid rgba(255,255,255,.12);
+        border-radius:15px;
+
+        background:rgba(255,255,255,.06);
+        color:white!important;
+
+        font-size:15px;
+        text-align:center;
+        opacity:1;
+      }
+
+      .nav-links.mobile .nav-link.active,
+      .nav-links.mobile .nav-link:hover{
+        background:var(--gold);
+        border-color:var(--gold);
+        color:#2B2015!important;
+      }
+
+      .hero-meta{
+        display:none;
+      }
+
+      .section-head{
+        grid-template-columns:1fr;
+        gap:20px;
+      }
+
+      .event-strip-inner{
+        grid-template-columns:1fr 1fr;
+      }
+
+      .event-strip-cell:nth-child(2){
+        border-right:0;
+      }
+
+      .event-strip-cell:nth-child(-n+2){
+        border-bottom:1px solid var(--line);
+      }
+
+      .municipality-grid{
+        grid-template-columns:1fr 1fr;
+      }
+
+      .municipality-card:last-child{
+        grid-column:1/-1;
+      }
+
+      .purpose{
+        grid-template-columns:1fr;
+      }
+
+      .purpose-image{
+        min-height:480px;
+      }
+
+      .purpose-copy{
+        padding:65px 7vw;
+      }
+
+      .route-layout{
+        grid-template-columns:1fr;
+      }
+
+      #routeMap{
+        min-height:530px;
+      }
+
+      .fair-grid{
+        grid-template-columns:1fr 1fr;
+      }
+
+      .directory-grid{
+        grid-template-columns:1fr 1fr;
+      }
+
+      .contact-panel{
+        grid-template-columns:1fr;
+      }
+
+      .footer-grid{
+        grid-template-columns:1.2fr 1fr 1fr;
+      }
+
+      .footer-grid>div:last-child{
+        grid-column:1/-1;
+      }
+    }
+
+    /* ============================================================
+       22. RESPONSIVE MÓVIL
+       ============================================================ */
+
+    @media(max-width:720px){
+
+      .site-header{
+        padding:11px 16px;
+      }
+
+      .site-header.scrolled{
+        padding:8px 16px;
+      }
+
+      .brand-mark{
+        width:44px;
+        height:44px;
+        flex-basis:44px;
+      }
+
+      .brand-mark svg{
+        width:23px;
+        height:23px;
+      }
+
+      .brand strong{
+        font-size:19px;
+      }
+
+      .brand small{
+        font-size:6.5px;
+        letter-spacing:1.4px;
+      }
+
+      .menu-btn{
+        width:44px;
+        height:44px;
+      }
+
+      .hero{
+        min-height:100svh;
+        padding:120px 18px 55px;
+        align-items:flex-end;
+        background-position:58% center;
+      }
+
+      .hero-copy{
+        width:100%;
+        padding-bottom:18px;
+      }
+
+      .hero-eyebrow{
+        max-width:100%;
+        font-size:8px;
+        letter-spacing:2px;
+        line-height:1.5;
+      }
+
+      .hero-eyebrow::before{
+        width:27px;
+        flex:0 0 27px;
+      }
+
+      .hero h1{
+        max-width:100%;
+        margin:18px 0 20px;
+        font-size:clamp(54px,17vw,74px);
+        line-height:.88;
+        letter-spacing:-1.5px;
+        overflow-wrap:normal;
+      }
+
+      .hero h1 em{
+        line-height:.9;
+      }
+
+      .hero p{
+        max-width:100%;
+        font-size:12px;
+        line-height:1.72;
+      }
+
+      .hero-actions{
+        width:100%;
+        gap:9px;
+      }
+
+      .hero-actions .btn{
+        flex:1 1 100%;
+        min-height:48px;
+      }
+
+      .event-strip{
+        padding:0 18px;
+        margin-top:-8px;
+      }
+
+      .event-strip-inner{
+        grid-template-columns:1fr;
+      }
+
+      .event-strip-cell{
+        min-height:auto;
+        padding:20px;
+        border-right:0;
+        border-bottom:1px solid var(--line);
+      }
+
+      .event-strip-cell:last-child{
+        border-bottom:0;
+      }
+
+      .section{
+        padding:70px 18px;
+      }
+
+      .section.compact{
+        padding-top:55px;
+        padding-bottom:55px;
+      }
+
+      .section-head{
+        margin-bottom:37px;
+      }
+
+      .section-head h2{
+        max-width:100%;
+        font-size:clamp(43px,13.5vw,58px);
+        line-height:.96;
+        letter-spacing:-1px;
+      }
+
+      .section-head p{
+        font-size:11.5px;
+        line-height:1.75;
+      }
+
+      .municipality-grid{
+        grid-template-columns:1fr;
+      }
+
+      .municipality-card,
+      .municipality-card:last-child{
+        min-height:430px;
+        grid-column:auto;
+      }
+
+      .municipality-content{
+        left:22px;
+        right:22px;
+        bottom:22px;
+      }
+
+      .municipality-content h3{
+        font-size:37px;
+      }
+
+      .purpose-image{
+        min-height:360px;
+      }
+
+      .purpose-copy{
+        padding:50px 18px;
+      }
+
+      .purpose-copy h2{
+        font-size:clamp(44px,13vw,57px);
+        line-height:.95;
+      }
+
+      .slide{
+        height:480px;
+      }
+
+      .slide-caption{
+        left:22px;
+        right:22px;
+        bottom:68px;
+      }
+
+      .slide-caption h3{
+        font-size:36px;
+      }
+
+      .carousel-btn{
+        width:42px;
+        height:42px;
+        top:auto;
+        bottom:17px;
+        transform:none;
+      }
+
+      .carousel-btn.prev{
+        left:17px;
+      }
+
+      .carousel-btn.next{
+        right:17px;
+      }
+
+      .carousel-dots{
+        bottom:34px;
+      }
+
+      .inner-hero{
+        min-height:74svh;
+        padding:118px 18px 48px;
+        background-position:center;
+      }
+
+      .inner-copy{
+        width:100%;
+      }
+
+      .inner-copy h1{
+        max-width:100%;
+        margin:16px 0 18px;
+        font-size:clamp(50px,14vw,67px);
+        line-height:.92;
+        letter-spacing:-1.3px;
+        overflow-wrap:break-word;
+      }
+
+      .inner-copy p{
+        font-size:11.5px;
+        line-height:1.72;
+      }
+
+      .route-info{
+        padding:28px 23px;
+      }
+
+      .route-info h3{
+        font-size:38px;
+      }
+
+      .route-stop{
+        grid-template-columns:43px 1fr 36px;
+      }
+
+      #routeMap{
+        min-height:430px;
+      }
+
+      .municipal-detail,
+      .municipal-detail:nth-child(even){
+        grid-template-columns:1fr;
+      }
+
+      .municipal-detail:nth-child(even) .municipal-photo{
+        order:0;
+      }
+
+      .municipal-photo{
+        min-height:360px;
+      }
+
+      .municipal-copy{
+        padding:50px 18px;
+      }
+
+      .municipal-copy h2{
+        font-size:clamp(46px,13vw,59px);
+      }
+
+      .municipal-links .btn{
+        width:100%;
+      }
+
+      .fair-grid,
+      .summit-grid,
+      .directory-grid,
+      .plan-grid{
+        grid-template-columns:1fr;
+      }
+
+      .directory-tools{
+        align-items:stretch;
+      }
+
+      .filters{
+        width:100%;
+        flex-wrap:nowrap;
+        overflow-x:auto;
+        padding-bottom:4px;
+        scrollbar-width:none;
+      }
+
+      .filters::-webkit-scrollbar{
+        display:none;
+      }
+
+      .filter-btn{
+        white-space:nowrap;
+      }
+
+      .directory-search{
+        min-width:0;
+        flex:1 1 100%;
+      }
+
+      .directory-img{
+        height:245px;
+      }
+
+      .contact-panel{
+        padding:34px 23px;
+      }
+
+      .contact-panel h2{
+        font-size:clamp(43px,13vw,57px);
+      }
+
+      .contact-actions .btn{
+        width:100%;
+      }
+
+      .footer-grid{
+        grid-template-columns:1fr;
+        gap:32px;
+      }
+
+      .footer-grid>div:last-child{
+        grid-column:auto;
+      }
+
+      .footer-copy{
+        flex-direction:column;
+        gap:7px;
+      }
+
+      .sticky-cta{
+        right:14px;
+        bottom:14px;
+      }
+    }
+
+    @media(max-width:430px){
+
+      .brand small{
+        display:none;
+      }
+
+      .hero h1{
+        font-size:clamp(50px,16vw,64px);
+      }
+
+      .inner-copy h1{
+        font-size:clamp(45px,13.7vw,57px);
+      }
+
+      .section-head h2,
+      .purpose-copy h2,
+      .municipal-copy h2{
+        font-size:clamp(40px,12.8vw,52px);
+      }
+
+      .sticky-cta{
+        width:48px;
+        height:48px;
+        padding:0;
+        display:grid;
+        place-items:center;
+      }
+
+      .sticky-cta span{
+        display:none;
+      }
+
+      .sticky-cta svg{
+        width:18px;
+        height:18px;
+      }
+    }
+
+    @media(prefers-reduced-motion:reduce){
+      *{
+        scroll-behavior:auto!important;
+        animation-duration:.01ms!important;
+        transition-duration:.01ms!important;
+      }
+    }
+  </style>
 </head>
-<body class="text-white min-h-screen flex flex-col justify-between selection:bg-blue-500 selection:text-white">
 
-    <!-- BARRA DE NAVEGACIÓN SUPERIOR -->
-    <header class="sticky top-0 z-50 backdrop-blur-md border-b border-white/30">
-        <div class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
-            <a href="#" onclick="switchPage('landing')" class="flex items-center gap-2 cursor-pointer">
-                <i class="fa-solid fa-wine-bottle text-blueAccent text-2xl"></i>
-                <span class="font-space font-bold text-lg tracking-wider text-white">RUTAS DEL VINO</span>
-            </a>
-            
-            <!-- Botón Menú Hamburguesa Móvil -->
-            <button id="menu-btn" class="md:hidden text-white focus:outline-none p-2 cursor-pointer" aria-label="Abrir menú">
-                <svg id="menu-icon" class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg>
+<body>
+
+  <!-- ============================================================
+       ICONOS
+       ============================================================ -->
+
+  <svg class="svg-library" aria-hidden="true">
+
+    <symbol id="icon-menu" viewBox="0 0 24 24">
+      <path d="M4 7h16M4 12h16M4 17h16"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="1.8"
+        stroke-linecap="round"/>
+    </symbol>
+
+    <symbol id="icon-close" viewBox="0 0 24 24">
+      <path d="M6 6l12 12M18 6 6 18"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="1.8"
+        stroke-linecap="round"/>
+    </symbol>
+
+    <symbol id="icon-arrow" viewBox="0 0 24 24">
+      <path d="M5 12h13M14 7l5 5-5 5"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="1.8"
+        stroke-linecap="round"
+        stroke-linejoin="round"/>
+    </symbol>
+
+    <symbol id="icon-left" viewBox="0 0 24 24">
+      <path d="m15 6-6 6 6 6"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="1.8"
+        stroke-linecap="round"
+        stroke-linejoin="round"/>
+    </symbol>
+
+    <symbol id="icon-right" viewBox="0 0 24 24">
+      <path d="m9 6 6 6-6 6"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="1.8"
+        stroke-linecap="round"
+        stroke-linejoin="round"/>
+    </symbol>
+
+    <symbol id="icon-map" viewBox="0 0 24 24">
+      <path d="M9 18 3.5 20.5V6L9 3.5l6 2.5 5.5-2.5V18L15 20.5 9 18Z"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="1.7"/>
+      <path d="M9 3.5V18M15 6v14.5"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="1.7"/>
+    </symbol>
+
+    <symbol id="icon-wine" viewBox="0 0 24 24">
+      <path d="M7 3h10v4.5a5 5 0 0 1-10 0V3Z"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="1.6"/>
+      <path d="M12 12.5V20M8.5 20h7"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="1.6"
+        stroke-linecap="round"/>
+    </symbol>
+
+    <symbol id="icon-store" viewBox="0 0 24 24">
+      <path d="M4 9h16l-2-5H6L4 9Zm1 0v11h14V9"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="1.6"
+        stroke-linejoin="round"/>
+      <path d="M9 20v-6h6v6"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="1.6"/>
+    </symbol>
+
+    <symbol id="icon-users" viewBox="0 0 24 24">
+      <circle cx="9" cy="8" r="3"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="1.6"/>
+      <circle cx="17" cy="9" r="2.4"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="1.6"/>
+      <path d="M3.5 20c.5-4 2.3-6 5.5-6s5 2 5.5 6M14.5 15c3.2-.4 5.2 1.3 5.7 5"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="1.6"
+        stroke-linecap="round"/>
+    </symbol>
+
+    <symbol id="icon-culture" viewBox="0 0 24 24">
+      <path d="M4 20h16M6 17h12M7 17V9m3 8V9m4 8V9m3 8V9M4 9h16L12 4 4 9Z"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="1.6"
+        stroke-linejoin="round"/>
+    </symbol>
+
+    <symbol id="icon-search" viewBox="0 0 24 24">
+      <circle cx="10.5" cy="10.5" r="6"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="1.7"/>
+      <path d="m15 15 5 5"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="1.7"
+        stroke-linecap="round"/>
+    </symbol>
+
+    <symbol id="icon-leaf" viewBox="0 0 24 24">
+      <path d="M19 4C10 4 5 8.5 5 15c0 2.7 1.7 5 4.5 5 6.5 0 9.5-8 9.5-16Z"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="1.6"/>
+      <path d="M6 19c3-5 6-8 11-11"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="1.6"
+        stroke-linecap="round"/>
+    </symbol>
+
+    <symbol id="icon-sun" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="4"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="1.6"/>
+      <path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M19 5l-2 2M7 17l-2 2"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="1.6"
+        stroke-linecap="round"/>
+    </symbol>
+
+    <symbol id="icon-water" viewBox="0 0 24 24">
+      <path d="M12 3S6 10 6 15a6 6 0 0 0 12 0c0-5-6-12-6-12Z"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="1.6"/>
+    </symbol>
+
+    <symbol id="icon-bus" viewBox="0 0 24 24">
+      <path d="M6 4h12c1.2 0 2 1 2 2v11H4V6c0-1 1-2 2-2Z"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="1.6"/>
+      <path d="M4 9h16M7 17v3M17 17v3M7 14h.01M17 14h.01"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="1.6"
+        stroke-linecap="round"/>
+    </symbol>
+
+    <symbol id="icon-grape" viewBox="0 0 24 24">
+      <circle cx="10" cy="9" r="2.3"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="1.5"/>
+      <circle cx="14" cy="9" r="2.3"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="1.5"/>
+      <circle cx="8" cy="13" r="2.3"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="1.5"/>
+      <circle cx="12" cy="13" r="2.3"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="1.5"/>
+      <circle cx="16" cy="13" r="2.3"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="1.5"/>
+      <circle cx="10" cy="17" r="2.3"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="1.5"/>
+      <circle cx="14" cy="17" r="2.3"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="1.5"/>
+      <path d="M12 6c0-2 1-3 3-4M12 5c-2-1-3-1-4 0"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="1.5"
+        stroke-linecap="round"/>
+    </symbol>
+
+  </svg>
+
+  <!-- ============================================================
+       HEADER
+       ============================================================ -->
+
+  <header class="site-header" id="siteHeader">
+
+    <nav class="nav">
+
+      <button class="brand" data-route="inicio" aria-label="Inicio">
+
+        <span class="brand-mark">
+          <svg>
+            <use href="#icon-grape"></use>
+          </svg>
+        </span>
+
+        <span>
+          <strong>Valle de Cinti</strong>
+          <small>Camargo · Villa Abecia · Las Carreras</small>
+        </span>
+
+      </button>
+
+      <div class="nav-links" id="navLinks">
+
+        <button class="nav-link active" data-route="inicio">
+          Inicio
+        </button>
+
+        <button class="nav-link" data-route="ruta">
+          La Ruta
+        </button>
+
+        <button class="nav-link" data-route="municipios">
+          Municipios
+        </button>
+
+        <button class="nav-link" data-route="feria">
+          Feria & Cumbre
+        </button>
+
+        <button class="nav-link" data-route="planifica">
+          Planifica tu visita
+        </button>
+
+      </div>
+
+      <button
+        class="menu-btn"
+        id="menuBtn"
+        aria-label="Abrir menú"
+        aria-expanded="false"
+      >
+        <svg>
+          <use href="#icon-menu"></use>
+        </svg>
+      </button>
+
+    </nav>
+
+  </header>
+
+  <!-- ============================================================
+       CONTENIDO
+       ============================================================ -->
+
+  <main>
+
+    <!-- ==========================================================
+         PÁGINA 1 — INICIO
+         ========================================================== -->
+
+    <section class="page active" id="page-inicio">
+
+      <div class="hero">
+
+        <div class="hero-copy">
+
+          <div class="hero-eyebrow">
+            Feria & Cumbre de Turismo Eco-cultural
+          </div>
+
+          <h1>
+            Valle de
+            <em>Cinti</em>
+          </h1>
+
+          <p>
+            Tres municipios unidos para mostrar un territorio de vino,
+            singani, naturaleza, patrimonio, gastronomía y producción
+            local. Conoce la ruta, encuentra bodegas, descubre experiencias
+            y conecta directamente con quienes hacen posible el Valle de Cinti.
+          </p>
+
+          <div class="hero-actions">
+
+            <button class="btn btn-primary" data-route="ruta">
+              Explorar la ruta
+              <svg>
+                <use href="#icon-arrow"></use>
+              </svg>
             </button>
 
-            <!-- Menú de Enlaces (Páginas) -->
-            <nav id="nav-menu" class="hidden md:flex flex-col md:flex-row items-center gap-6 absolute md:relative top-full left-0 w-full md:w-auto bg-white/10 md:bg-transparent p-6 md:p-0 border-b border-white/10 md:border-none shadow-2xl md:shadow-none">
-                <button onclick="switchPage('landing')" class="nav-link text-sm text-slate-300 hover:text-white transition-colors cursor-pointer">Inicio</button>
-                <button onclick="switchPage('camargo')" class="nav-link text-sm text-slate-300 hover:text-white transition-colors cursor-pointer">Camargo</button>
-                <button onclick="switchPage('villaabecia')" class="nav-link text-sm text-slate-300 hover:text-white transition-colors cursor-pointer">Villa Abecia</button>
-                <button onclick="switchPage('lascarreras')" class="nav-link text-sm text-slate-300 hover:text-white transition-colors cursor-pointer">Las Carreras</button>
-            </nav>
+            <button class="btn btn-light" data-route="feria">
+              Conocer la feria y cumbre
+            </button>
+
+          </div>
+
         </div>
-    </header>
 
-    <!-- CONTENEDOR PRINCIPAL DE LAS 4 PÁGINAS (SPA) -->
-    <main class="flex-grow max-w-6xl mx-auto px-6 py-10 w-full">
+        <div class="hero-meta">
 
-        <!-- ================= PAGE 1: LANDING PRINCIPAL ================= -->
-        <section id="page-landing" class="page-section active space-y-16">
-            <!-- Hero Banner -->
-            <div class="flex flex-col md:flex-row items-center gap-12 py-10">
-                <div class="flex-1 space-y-6 text-center md:text-left">
-                    <span class="inline-block px-4 py-1.5 rounded-full bg-blue-500/10 border border-blue-500/30 text-blue-400 text-xs font-semibold uppercase tracking-widest">
-                        Valle de Los Cinti • Chuquisaca
-                    </span>
-                    <h1 class="text-4xl md:text-6xl font-extrabold tracking-tight leading-tight">
-                        Descubre la <span class="text-blue-500">Ruta del Vino</span> y Tradiciones
-                    </h1>
-                    <p class="text-slate-300 text-base md:text-lg max-w-xl mx-auto md:mx-0">
-                        Un recorrido inmersivo a través de bodegas históricas, cañones imponentes, gastronomía única y uvas de altura cultivadas al sur de Bolivia.
-                    </p>
-                    <div class="flex flex-wrap justify-center md:justify-start gap-4">
-                        <button onclick="switchPage('camargo')" class="bg-blueAccent hover:bg-blue-600 text-white font-bold py-3 px-8 rounded-full shadow-lg shadow-blue-500/30 transition-all">
-                            Explorar Camargo
-                        </button>
-                        <button onclick="switchPage('villaabecia')" class="glass-card hover:bg-white/10 text-white font-semibold py-3 px-8 rounded-full transition-all">
-                            Ver Villa Abecia
-                        </button>
-                    </div>
-                </div>
-                <div class="flex-1 w-full max-w-md">
-                    <div class="glass-card rounded-2xl overflow-hidden p-2 shadow-2xl">
-                        <img src="https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?auto=format&fit=crop&w=800&q=80" alt="Viñedos y Vinos de Los Cintis" class="w-full h-80 object-cover rounded-xl">
-                    </div>
-                </div>
+          <div class="hero-meta-card">
+            <strong>3</strong>
+            <span>Municipios articulados</span>
+          </div>
+
+          <div class="hero-meta-card">
+            <strong>1 ruta</strong>
+            <span>Territorio compartido</span>
+          </div>
+
+          <div class="hero-meta-card">
+            <strong>Eco-cultural</strong>
+            <span>Turismo con identidad</span>
+          </div>
+
+        </div>
+
+      </div>
+
+      <!-- PROPÓSITO RÁPIDO -->
+
+      <div class="event-strip">
+
+        <div class="event-strip-inner reveal">
+
+          <div class="event-strip-cell">
+
+            <div class="label">
+              La propuesta
             </div>
 
-            <!-- Destinos Grid (Las 3 Ciudades) -->
+            <strong>
+              Visitar · conocer · comprar
+            </strong>
+
+            <p>
+              La información debe conducir a una acción concreta:
+              ruta, contacto, visita o compra local.
+            </p>
+
+          </div>
+
+          <div class="event-strip-cell">
+
+            <div class="label">
+              Territorio
+            </div>
+
+            <strong>
+              Camargo
+            </strong>
+
+            <p>
+              Vino, patrimonio, paisaje y aventura.
+            </p>
+
+          </div>
+
+          <div class="event-strip-cell">
+
+            <div class="label">
+              Territorio
+            </div>
+
+            <strong>
+              Villa Abecia
+            </strong>
+
+            <p>
+              Pozas, bodegas, cultura y Cañón de los Cintis.
+            </p>
+
+          </div>
+
+          <div class="event-strip-cell">
+
+            <div class="label">
+              Territorio
+            </div>
+
+            <strong>
+              Las Carreras
+            </strong>
+
+            <p>
+              Petroglifos, naturaleza y comunidades.
+            </p>
+
+          </div>
+
+        </div>
+
+      </div>
+
+      <!-- MUNICIPIOS -->
+
+      <section class="section">
+
+        <div class="wrap">
+
+          <div class="section-head reveal">
+
             <div>
-                <h2 class="text-2xl md:text-3xl font-bold text-center mb-10">Municipios de la Ruta Turística</h2>
-                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-                    <!-- Camargo Card -->
-                    <div onclick="switchPage('camargo')" class="glass-card rounded-2xl p-6 cursor-pointer hover:border-blue-400 transition-all group">
-                        <div class="h-48 rounded-xl overflow-hidden mb-4">
-                            <img src="https://images.unsplash.com/photo-1506377247377-2a5b3b417ebb?auto=format&fit=crop&w=600&q=80" alt="Camargo" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
-                        </div>
-                        <h3 class="text-xl font-bold mb-2 text-blue-400">Camargo</h3>
-                        <p class="text-slate-400 text-sm mb-4">La cuna del Singani e histórica capital vitivinícola del Valle de Cinti con más de 18 bodegas.</p>
-                        <span class="text-xs font-semibold text-white flex items-center gap-1 group-hover:underline">Ver actividades y bodegas <i class="fa-solid fa-arrow-right"></i></span>
-                    </div>
-                    <!-- Villa Abecia Card -->
-                    <div onclick="switchPage('villaabecia')" class="glass-card rounded-2xl p-6 cursor-pointer hover:border-blue-400 transition-all group">
-                        <div class="h-48 rounded-xl overflow-hidden mb-4">
-                            <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=600&q=80" alt="Villa Abecia" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
-                        </div>
-                        <h3 class="text-xl font-bold mb-2 text-blue-400">Villa Abecia</h3>
-                        <p class="text-slate-400 text-sm mb-4">Famosa por sus pozas naturales de agua cristalina, arte rupestre ancestral y frutos libres de agrotóxicos.</p>
-                        <span class="text-xs font-semibold text-white flex items-center gap-1 group-hover:underline">Ver actividades y pozas <i class="fa-solid fa-arrow-right"></i></span>
-                    </div>
-                    <!-- Las Carreras Card -->
-                    <div onclick="switchPage('lascarreras')" class="glass-card rounded-2xl p-6 cursor-pointer hover:border-blue-400 transition-all group">
-                        <div class="h-48 rounded-xl overflow-hidden mb-4">
-                            <img src="https://images.unsplash.com/photo-1543353071-873f17a7a088?auto=format&fit=crop&w=600&q=80" alt="Las Carreras" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
-                        </div>
-                        <h3 class="text-xl font-bold mb-2 text-blue-400">Las Carreras</h3>
-                        <p class="text-slate-400 text-sm mb-4">Punto clave del circuito de haciendas coloniales, cañones imponentes y tradición vitivinícola única.</p>
-                        <span class="text-xs font-semibold text-white flex items-center gap-1 group-hover:underline">Ver detalles y atractivos <i class="fa-solid fa-arrow-right"></i></span>
-                    </div>
-                </div>
-            </div>
-        </section>
 
-        <!-- ================= PAGE 2: CAMARGO ================= -->
-        <section id="page-camargo" class="page-section space-y-12">
-            <div class="flex items-center gap-4">
-                <button onclick="switchPage('landing')" class="text-slate-400 hover:text-white"><i class="fa-solid fa-arrow-left"></i> Volver</button>
-                <span class="text-xs uppercase text-blue-400 tracking-widest font-semibold">Municipio de Chuquisaca</span>
-            </div>
-            
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
-                <div class="space-y-6">
-                    <h1 class="text-4xl md:text-5xl font-extrabold text-blue-400">Camargo</h1>
-                    <p class="text-slate-300 text-base leading-relaxed">
-                        Reconocida como la capital de la región de Los Cintis y cuna histórica del Singani boliviano. Posee alrededor de 18 bodegas activas que combinan estructuras coloniales con técnicas modernas de producción vinícola.
-                    </p>
-                    <div class="glass-card p-4 rounded-xl border-l-4 border-blue-500">
-                        <h4 class="font-bold text-white mb-1"><i class="fa-solid fa-utensils text-blue-400 mr-2"></i> Gastronomía Típica</h4>
-                        <p class="text-sm text-slate-300">La tradicional Picana Cinteña (acompañada con pasas de uva y carne suave al jugo de vino), acompañada de la clásica chicha o un ponche cinteño.</p>
-                    </div>
-                </div>
-                <div class="rounded-2xl overflow-hidden shadow-2xl glass-card p-2">
-                    <img src="https://images.unsplash.com/photo-1506377247377-2a5b3b417ebb?auto=format&fit=crop&w=800&q=80" alt="Camargo Viñedos" class="w-full h-72 object-cover rounded-xl">
-                </div>
+              <span class="kicker">
+                Un solo territorio
+              </span>
+
+              <h2>
+                Tres puertas de entrada al Valle.
+              </h2>
+
             </div>
 
-            <!-- Actividades y Atractivos -->
-            <div class="space-y-6">
-                <h3 class="text-2xl font-bold">Actividades y Cosas para Hacer en Camargo</h3>
-                <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
-                    <div class="glass-card p-6 rounded-xl space-y-3">
-                        <div class="text-blue-400 text-2xl"><i class="fa-solid fa-wine-glass-empty"></i></div>
-                        <h4 class="font-bold text-lg">Ruta de Bodegas Patrimoniales</h4>
-                        <p class="text-slate-300 text-sm">Visita bodegas históricas como San Pedro (cuna del Singani desde hace siglos), Cepa de Oro y Tierra Alta para catas guiadas.</p>
-                    </div>
-                    <div class="glass-card p-6 rounded-xl space-y-3">
-                        <div class="text-blue-400 text-2xl"><i class="fa-solid fa-hotel"></i></div>
-                        <h4 class="font-bold text-lg">Turismo de Hacienda</h4>
-                        <p class="text-slate-300 text-sm">Recorrido por antiguas haciendas coloniales y casonas que muestran la arquitectura tradicional del valle.</p>
-                    </div>
-                    <div class="glass-card p-6 rounded-xl space-y-3">
-                        <div class="text-blue-400 text-2xl"><i class="fa-solid fa-calendar-days"></i></div>
-                        <h4 class="font-bold text-lg">Feria Cultural Vitivinícola</h4>
-                        <p class="text-slate-300 text-sm">Participa en eventos anuales y festivales culturales con música en vivo, degustaciones y la tradicional pisada de uva.</p>
-                    </div>
-                </div>
-            </div>
-        </section>
+            <p>
+              Camargo, Villa Abecia y Las Carreras pueden mostrarse
+              como una experiencia conectada. Cada municipio conserva
+              su propia identidad mientras la ruta reúne atractivos,
+              productores, bodegas, gastronomía, artesanía y servicios.
+            </p>
 
-        <!-- ================= PAGE 3: VILLA ABECIA ================= -->
-        <section id="page-villaabecia" class="page-section space-y-12">
-            <div class="flex items-center gap-4">
-                <button onclick="switchPage('landing')" class="text-slate-400 hover:text-white"><i class="fa-solid fa-arrow-left"></i> Volver</button>
-                <span class="text-xs uppercase text-blue-400 tracking-widest font-semibold">Municipio de Los Cintis</span>
-            </div>
-            
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
-                <div class="space-y-6">
-                    <h1 class="text-4xl md:text-5xl font-extrabold text-blue-400">Villa Abecia</h1>
-                    <p class="text-slate-300 text-base leading-relaxed">
-                        Un paraíso de clima cálido rodeado de enormes piedras coloradas. Destaca por su producción frutal completamente libre de agrotóxicos y su impresionante cadena de balnearios naturales.
-                    </p>
-                    <div class="glass-card p-4 rounded-xl border-l-4 border-blue-500">
-                        <h4 class="font-bold text-white mb-1"><i class="fa-solid fa-utensils text-blue-400 mr-2"></i> Tradición Culinaria</h4>
-                        <p class="text-sm text-slate-300">Anticuchos artesanales al carbón por las tardes, exquisitos postres con duraznos y brevas, y el famoso destilado de higo "500".</p>
-                    </div>
-                </div>
-                <div class="rounded-2xl overflow-hidden shadow-2xl glass-card p-2">
-                    <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=80" alt="Villa Abecia Naturaleza" class="w-full h-72 object-cover rounded-xl">
-                </div>
-            </div>
+          </div>
 
-            <!-- Actividades y Atractivos -->
-            <div class="space-y-6">
-                <h3 class="text-2xl font-bold">Actividades y Cosas para Hacer en Villa Abecia</h3>
-                <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
-                    <div class="glass-card p-6 rounded-xl space-y-3">
-                        <div class="text-blue-400 text-2xl"><i class="fa-solid fa-water"></i></div>
-                        <h4 class="font-bold text-lg">Las Pozas del Río Chico</h4>
-                        <p class="text-slate-300 text-sm">Caminata por el cauce para descubrir una cadena de más de 20 pozas naturales de agua cristalina ideal para sumergirse.</p>
-                    </div>
-                    <div class="glass-card p-6 rounded-xl space-y-3">
-                        <div class="text-blue-400 text-2xl"><i class="fa-solid fa-mountain-sun"></i></div>
-                        <h4 class="font-bold text-lg">Pinturas Rupestres</h4>
-                        <p class="text-slate-300 text-sm">Exploración arqueológica guiada para observar petroglifos, grabados antiguos y arte en rocas milenarias.</p>
-                    </div>
-                    <div class="glass-card p-6 rounded-xl space-y-3">
-                        <div class="text-blue-400 text-2xl"><i class="fa-solid fa-face-laugh-beam"></i></div>
-                        <h4 class="font-bold text-lg">Carnaval de tus Sueños</h4>
-                        <p class="text-slate-300 text-sm">Disfruta de una de las festividades más alegres de la región con chicha, guindao y hospitalidad única.</p>
-                    </div>
-                </div>
-            </div>
-        </section>
+          <div class="municipality-grid">
 
-        <!-- ================= PAGE 4: LAS CARRERAS ================= -->
-        <section id="page-lascarreras" class="page-section space-y-12">
-            <div class="flex items-center gap-4">
-                <button onclick="switchPage('landing')" class="text-slate-400 hover:text-white"><i class="fa-solid fa-arrow-left"></i> Volver</button>
-                <span class="text-xs uppercase text-blue-400 tracking-widest font-semibold">Municipio Vitivinícola</span>
-            </div>
-            
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
-                <div class="space-y-6">
-                    <h1 class="text-4xl md:text-5xl font-extrabold text-blue-400">Las Carreras</h1>
-                    <p class="text-slate-300 text-base leading-relaxed">
-                        El punto final o de partida de la majestuosa Ruta del Vino en los Cintis. Con bodegas artesanales y de altura, Las Carreras impresiona por sus paisajes flanqueados por enormes cañones y formaciones geológicas únicas.
-                    </p>
-                    <div class="glass-card p-4 rounded-xl border-l-4 border-blue-500">
-                        <h4 class="font-bold text-white mb-1"><i class="fa-solid fa-utensils text-blue-400 mr-2"></i> Gastronomía Local</h4>
-                        <p class="text-sm text-slate-300">Degustación de carnes al carbón como el chancho a la cruz, acompañamientos de choclo cinteño y embutidos regionales artesanales.</p>
-                    </div>
-                </div>
-                <div class="rounded-2xl overflow-hidden shadow-2xl glass-card p-2">
-                    <img src="https://images.unsplash.com/photo-1543353071-873f17a7a088?auto=format&fit=crop&w=800&q=80" alt="Las Carreras Paisajes" class="w-full h-72 object-cover rounded-xl">
-                </div>
-            </div>
+            <button
+              class="municipality-card reveal"
+              data-route="municipios"
+            >
 
-            <!-- Actividades y Atractivos -->
-            <div class="space-y-6">
-                <h3 class="text-2xl font-bold">Actividades y Cosas para Hacer en Las Carreras</h3>
-                <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
-                    <div class="glass-card p-6 rounded-xl space-y-3">
-                        <div class="text-blue-400 text-2xl"><i class="fa-solid fa-route"></i></div>
-                        <h4 class="font-bold text-lg">Circuito de Bodegas de Altura</h4>
-                        <p class="text-slate-300 text-sm">Visita viñedos locales especializados en uvas Moscatel de Alejandría, Tannat y Syrah en medio de un cañón fascinante.</p>
-                    </div>
-                    <div class="glass-card p-6 rounded-xl space-y-3">
-                        <div class="text-blue-400 text-2xl"><i class="fa-solid fa-camera-retro"></i></div>
-                        <h4 class="font-bold text-lg">Turismo Aventura y Cañones</h4>
-                        <p class="text-slate-300 text-sm">Excursiones fotográficas y caminatas por las formaciones geológicas del imponente Cañón de los Cintis.</p>
-                    </div>
-                    <div class="glass-card p-6 rounded-xl space-y-3">
-                        <div class="text-blue-400 text-2xl"><i class="fa-solid fa-cheese"></i></div>
-                        <h4 class="font-bold text-lg">Agroturismo y Sabores</h4>
-                        <p class="text-slate-300 text-sm">Prueba quesos de cabra artesanales, jamones serranos locales y dulces tradicionales de la zona.</p>
-                    </div>
+              <img
+                src="https://api.rutadelvinobolivia.com/img/attractives/58/93bc40d6-0abb-478d-902d-68473868222d.png"
+                alt="Vista aérea del centro de Camargo"
+                loading="lazy"
+              >
+
+              <div class="municipality-content">
+
+                <div class="municipality-number">
+                  01 · Camargo
                 </div>
-            </div>
-        </section>
 
-    </main>
+                <h3>
+                  Camargo
+                </h3>
 
-    <!-- PIE DE PÁGINA -->
-    <footer class="border-t border-white/30 py-8 mt-16">
-        <div class="max-w-6xl mx-auto px-6 text-center text-slate-400 text-sm space-y-2">
-            <p>&copy; 2026 Rutas del Vino - Valle de Los Cinti (Chuquisaca). Todos los derechos reservados.</p>
-            <p class="text-xs text-blue-400">Camargo • Villa Abecia • Las Carreras</p>
+                <p>
+                  Vitivinicultura, bodegas, patrimonio,
+                  cascadas, paisaje y tradición productiva.
+                </p>
+
+              </div>
+
+            </button>
+
+            <button
+              class="municipality-card reveal"
+              data-route="municipios"
+            >
+
+              <img
+                src="https://api.rutadelvinobolivia.com/img/attractives/60/277a960b-3295-4031-a5b5-5159bb573875.jpeg"
+                alt="Las Pozas de Villa Abecia"
+                loading="lazy"
+              >
+
+              <div class="municipality-content">
+
+                <div class="municipality-number">
+                  02 · Villa Abecia
+                </div>
+
+                <h3>
+                  Villa Abecia
+                </h3>
+
+                <p>
+                  Aguas cristalinas, viñedos, bodegas,
+                  patrimonio y paisajes del Cañón de los Cintis.
+                </p>
+
+              </div>
+
+            </button>
+
+            <button
+              class="municipality-card reveal"
+              data-route="municipios"
+            >
+
+              <img
+                src="https://api.rutadelvinobolivia.com/img/attractives/67/ffd572a2-2c90-46f1-bd41-03c91f12f18b.jpg"
+                alt="Petroglifos de Las Carreras"
+                loading="lazy"
+              >
+
+              <div class="municipality-content">
+
+                <div class="municipality-number">
+                  03 · Las Carreras
+                </div>
+
+                <h3>
+                  Las Carreras
+                </h3>
+
+                <p>
+                  Petroglifos, comunidades, naturaleza
+                  y caminos que conectan la historia del Valle.
+                </p>
+
+              </div>
+
+            </button>
+
+          </div>
+
         </div>
-    </footer>
 
-    <!-- SCRIPT DE NAVEGACIÓN Y MENÚ MÓVIL -->
-    <script>
-        function switchPage(pageId) {
-            // Ocultar todas las secciones
-            document.querySelectorAll('.page-section').forEach(sec => {
-                sec.classList.remove('active');
+      </section>
+
+      <!-- PROPÓSITO -->
+
+      <section class="purpose">
+
+        <div class="purpose-image"></div>
+
+        <div class="purpose-copy reveal">
+
+          <span class="kicker">
+            Feria + Cumbre + Ruta
+          </span>
+
+          <h2>
+            Que la información lleve a una experiencia.
+          </h2>
+
+          <p>
+            La plataforma no se limita a contar qué existe.
+            Organiza la oferta para que visitantes, operadores,
+            invitados nacionales e internacionales y compradores
+            puedan saber qué visitar, qué probar, dónde encontrarlo
+            y cómo contactar con los actores del territorio.
+          </p>
+
+          <div class="purpose-list">
+
+            <div class="purpose-item">
+
+              <div class="purpose-icon">
+                <svg>
+                  <use href="#icon-wine"></use>
+                </svg>
+              </div>
+
+              <div>
+                <strong>
+                  Ruta del vino y del singani
+                </strong>
+
+                <span>
+                  Bodegas, viñedos, degustaciones y experiencias
+                  vinculadas con la identidad cinteña.
+                </span>
+              </div>
+
+            </div>
+
+            <div class="purpose-item">
+
+              <div class="purpose-icon">
+                <svg>
+                  <use href="#icon-store"></use>
+                </svg>
+              </div>
+
+              <div>
+                <strong>
+                  Feria productiva y artesanal
+                </strong>
+
+                <span>
+                  Productos agrícolas, alimentos transformados,
+                  gastronomía y artesanía de los tres municipios.
+                </span>
+              </div>
+
+            </div>
+
+            <div class="purpose-item">
+
+              <div class="purpose-icon">
+                <svg>
+                  <use href="#icon-users"></use>
+                </svg>
+              </div>
+
+              <div>
+                <strong>
+                  Cumbre de turismo
+                </strong>
+
+                <span>
+                  Espacio para compartir conocimiento,
+                  generar alianzas y proyectar el Valle de Cinti.
+                </span>
+              </div>
+
+            </div>
+
+            <div class="purpose-item">
+
+              <div class="purpose-icon">
+                <svg>
+                  <use href="#icon-culture"></use>
+                </svg>
+              </div>
+
+              <div>
+                <strong>
+                  Patrimonio eco-cultural
+                </strong>
+
+                <span>
+                  Naturaleza, arqueología, memoria,
+                  cultura viva y comunidades del territorio.
+                </span>
+              </div>
+
+            </div>
+
+          </div>
+
+        </div>
+
+      </section>
+
+      <!-- GALERÍA -->
+
+      <section class="section">
+
+        <div class="wrap">
+
+          <div class="section-head reveal">
+
+            <div>
+
+              <span class="kicker">
+                Galería del territorio
+              </span>
+
+              <h2>
+                El Valle se entiende cuando se ve.
+              </h2>
+
+            </div>
+
+            <p>
+              Naturaleza, patrimonio, vino y paisaje se integran
+              en una misma experiencia. Este carrusel puede crecer
+              posteriormente con fotografías oficiales de cada
+              municipio, productor y expositor.
+            </p>
+
+          </div>
+
+          <div
+            class="carousel-wrap reveal"
+            id="carouselWrap"
+          >
+
+            <div
+              class="carousel"
+              id="carousel"
+            >
+
+              <article class="slide">
+
+                <img
+                  src="https://api.rutadelvinobolivia.com/img/wineries/23/f1a0b718-6b35-4132-92b5-49757a3eeaab.jpeg"
+                  alt="Vino y productos del Valle de Cinti"
+                  loading="lazy"
+                >
+
+                <div class="slide-caption">
+
+                  <span>
+                    Valle de Cinti
+                  </span>
+
+                  <h3>
+                    Vino, singani y producción local.
+                  </h3>
+
+                  <p>
+                    Una ruta productiva que conecta territorio,
+                    productores y visitantes.
+                  </p>
+
+                </div>
+
+              </article>
+
+              <article class="slide">
+
+                <img
+                  src="https://api.rutadelvinobolivia.com/img/attractives/106/c7126902-e805-45db-87c0-faf287421820.jpg"
+                  alt="Cascada de Sarcaca en Camargo"
+                  loading="lazy"
+                >
+
+                <div class="slide-caption">
+
+                  <span>
+                    Camargo
+                  </span>
+
+                  <h3>
+                    Cascada de Sarcaca.
+                  </h3>
+
+                  <p>
+                    Naturaleza y aventura dentro de la oferta
+                    turística del municipio.
+                  </p>
+
+                </div>
+
+              </article>
+
+              <article class="slide">
+
+                <img
+                  src="https://api.rutadelvinobolivia.com/img/attractives/60/277a960b-3295-4031-a5b5-5159bb573875.jpeg"
+                  alt="Pozas naturales de Villa Abecia"
+                  loading="lazy"
+                >
+
+                <div class="slide-caption">
+
+                  <span>
+                    Villa Abecia
+                  </span>
+
+                  <h3>
+                    Las Pozas.
+                  </h3>
+
+                  <p>
+                    Agua, roca y paisaje dentro del Cañón de los Cintis.
+                  </p>
+
+                </div>
+
+              </article>
+
+              <article class="slide">
+
+                <img
+                  src="https://api.rutadelvinobolivia.com/img/attractives/67/ffd572a2-2c90-46f1-bd41-03c91f12f18b.jpg"
+                  alt="Valle de los Petroglifos de Las Carreras"
+                  loading="lazy"
+                >
+
+                <div class="slide-caption">
+
+                  <span>
+                    Las Carreras
+                  </span>
+
+                  <h3>
+                    Valle de los Petroglifos.
+                  </h3>
+
+                  <p>
+                    Patrimonio arqueológico integrado
+                    a un paisaje rural y natural.
+                  </p>
+
+                </div>
+
+              </article>
+
+              <article class="slide">
+
+                <img
+                  src="https://api.rutadelvinobolivia.com/img/attractives/57/89c7323c-11de-43b5-80a3-d5fab2bdb5cd.jpg"
+                  alt="Plaza 25 de Mayo de Villa Abecia"
+                  loading="lazy"
+                >
+
+                <div class="slide-caption">
+
+                  <span>
+                    Villa Abecia
+                  </span>
+
+                  <h3>
+                    Plaza y vida local.
+                  </h3>
+
+                  <p>
+                    Cultura, comunidad y patrimonio
+                    como parte de la experiencia turística.
+                  </p>
+
+                </div>
+
+              </article>
+
+            </div>
+
+            <button
+              class="carousel-btn prev"
+              id="carouselPrev"
+              aria-label="Fotografía anterior"
+            >
+              <svg>
+                <use href="#icon-left"></use>
+              </svg>
+            </button>
+
+            <button
+              class="carousel-btn next"
+              id="carouselNext"
+              aria-label="Fotografía siguiente"
+            >
+              <svg>
+                <use href="#icon-right"></use>
+              </svg>
+            </button>
+
+            <div
+              class="carousel-dots"
+              id="carouselDots"
+            ></div>
+
+          </div>
+
+        </div>
+
+      </section>
+
+    </section>
+
+    <!-- ==========================================================
+         PÁGINA 2 — LA RUTA
+         ========================================================== -->
+
+    <section class="page" id="page-ruta">
+
+      <div class="inner-hero route-hero">
+
+        <div class="inner-copy">
+
+          <div class="hero-eyebrow">
+            Ruta territorial · Valle de Cinti
+          </div>
+
+          <h1>
+            Tres municipios.<br>
+            Un solo recorrido.
+          </h1>
+
+          <p>
+            Una ruta para conectar bodegas, atractivos,
+            naturaleza, gastronomía, patrimonio, productores
+            y comunidades de Camargo, Villa Abecia y Las Carreras.
+          </p>
+
+        </div>
+
+      </div>
+
+      <section class="section">
+
+        <div class="wrap">
+
+          <div class="section-head reveal">
+
+            <div>
+
+              <span class="kicker">
+                La experiencia completa
+              </span>
+
+              <h2>
+                Del mapa a la visita.
+              </h2>
+
+            </div>
+
+            <p>
+              La estructura de la ruta permite que el visitante
+              comprenda rápidamente dónde está cada municipio
+              y después avance hacia información específica:
+              bodegas, atractivos, productores y servicios.
+            </p>
+
+          </div>
+
+          <div class="route-layout">
+
+            <article class="route-info reveal">
+
+              <h3>
+                Recorre el Valle de norte a sur.
+              </h3>
+
+              <p>
+                Selecciona cada punto para centrar el mapa.
+                La versión final puede incorporar todos los
+                atractivos catalogados, bodegas, restaurantes,
+                hospedajes, guías y comercios.
+              </p>
+
+              <div class="route-stop">
+
+                <div class="route-num">
+                  01
+                </div>
+
+                <div>
+                  <strong>
+                    Camargo
+                  </strong>
+
+                  <span>
+                    Vitivinicultura, patrimonio,
+                    cascadas y experiencias del valle.
+                  </span>
+                </div>
+
+                <button
+                  class="map-focus"
+                  data-focus="camargo"
+                  aria-label="Mostrar Camargo en el mapa"
+                >
+                  <svg>
+                    <use href="#icon-map"></use>
+                  </svg>
+                </button>
+
+              </div>
+
+              <div class="route-stop">
+
+                <div class="route-num">
+                  02
+                </div>
+
+                <div>
+                  <strong>
+                    Villa Abecia
+                  </strong>
+
+                  <span>
+                    Pozas, bodegas, patrimonio
+                    y paisajes del Cañón de los Cintis.
+                  </span>
+                </div>
+
+                <button
+                  class="map-focus"
+                  data-focus="abecia"
+                  aria-label="Mostrar Villa Abecia en el mapa"
+                >
+                  <svg>
+                    <use href="#icon-map"></use>
+                  </svg>
+                </button>
+
+              </div>
+
+              <div class="route-stop">
+
+                <div class="route-num">
+                  03
+                </div>
+
+                <div>
+                  <strong>
+                    Las Carreras
+                  </strong>
+
+                  <span>
+                    Petroglifos, comunidades,
+                    naturaleza y ecoturismo.
+                  </span>
+                </div>
+
+                <button
+                  class="map-focus"
+                  data-focus="carreras"
+                  aria-label="Mostrar Las Carreras en el mapa"
+                >
+                  <svg>
+                    <use href="#icon-map"></use>
+                  </svg>
+                </button>
+
+              </div>
+
+            </article>
+
+            <div
+              id="routeMap"
+              class="reveal"
+              aria-label="Mapa turístico del Valle de Cinti"
+            ></div>
+
+          </div>
+
+        </div>
+
+      </section>
+
+      <section class="section compact">
+
+        <div class="wrap">
+
+          <div class="contact-panel reveal">
+
+            <div>
+
+              <span
+                class="kicker"
+                style="color:var(--gold-soft)"
+              >
+                Construir la ruta
+              </span>
+
+              <h2>
+                De un mapa general a cientos de puntos específicos.
+              </h2>
+
+              <p>
+                El sistema está preparado para crecer:
+                cada marcador puede representar una bodega,
+                restaurante, hospedaje, atractivo, artesano,
+                productor, guía u operador de turismo.
+              </p>
+
+              <div class="contact-actions">
+
+                <button
+                  class="btn btn-primary"
+                  data-route="feria"
+                >
+                  Ver directorio
+                  <svg>
+                    <use href="#icon-arrow"></use>
+                  </svg>
+                </button>
+
+              </div>
+
+            </div>
+
+            <div class="contact-box">
+
+              <strong>
+                Ruta del Vino Bolivia
+              </strong>
+
+              <p>
+                Referencia externa para ampliar información
+                de bodegas y atractivos ya registrados.
+              </p>
+
+              <div class="contact-links">
+
+                <a
+                  href="https://rutadelvinobolivia.com/es/valle-de-cinti.html"
+                  target="_blank"
+                  rel="noopener"
+                >
+                  Explorar Valle de Cinti
+                </a>
+
+              </div>
+
+            </div>
+
+          </div>
+
+        </div>
+
+      </section>
+
+    </section>
+
+    <!-- ==========================================================
+         PÁGINA 3 — MUNICIPIOS
+         ========================================================== -->
+
+    <section class="page" id="page-municipios">
+
+      <div class="inner-hero municipios-hero">
+
+        <div class="inner-copy">
+
+          <div class="hero-eyebrow">
+            Identidad local · visión territorial
+          </div>
+
+          <h1>
+            Tres identidades.<br>
+            Un mismo Valle.
+          </h1>
+
+          <p>
+            La articulación territorial no elimina las diferencias:
+            permite que cada municipio muestre sus fortalezas
+            y las conecte con una experiencia turística mayor.
+          </p>
+
+        </div>
+
+      </div>
+
+      <!-- CAMARGO -->
+
+      <section class="municipal-detail">
+
+        <div
+          class="municipal-photo"
+          style="
+            background-image:
+            linear-gradient(rgba(0,0,0,.05),rgba(0,0,0,.05)),
+            url('https://api.rutadelvinobolivia.com/img/attractives/58/93bc40d6-0abb-478d-902d-68473868222d.png');
+          "
+        ></div>
+
+        <div class="municipal-copy reveal">
+
+          <div class="city-num">
+            Municipio 01
+          </div>
+
+          <h2>
+            Camargo
+          </h2>
+
+          <p>
+            Camargo forma parte de la identidad vitivinícola
+            del Valle de Cinti y reúne bodegas, patrimonio,
+            paisajes naturales y atractivos vinculados
+            con la historia productiva del territorio.
+          </p>
+
+          <div class="mini-tags">
+
+            <span class="mini-tag">
+              Bodegas
+            </span>
+
+            <span class="mini-tag">
+              Vino & singani
+            </span>
+
+            <span class="mini-tag">
+              Cascadas
+            </span>
+
+            <span class="mini-tag">
+              Patrimonio
+            </span>
+
+            <span class="mini-tag">
+              Gastronomía
+            </span>
+
+          </div>
+
+          <div class="municipal-links">
+
+            <a
+              class="btn btn-wine"
+              href="https://vivecamargo.com/"
+              target="_blank"
+              rel="noopener"
+            >
+              Turismo Camargo
+              <svg>
+                <use href="#icon-arrow"></use>
+              </svg>
+            </a>
+
+            <a
+              class="btn btn-outline"
+              href="https://rutadelvinobolivia.com/es/bodegas/cepa-de-oro.html"
+              target="_blank"
+              rel="noopener"
+            >
+              Ver una bodega
+            </a>
+
+          </div>
+
+        </div>
+
+      </section>
+
+      <!-- VILLA ABECIA -->
+
+      <section class="municipal-detail">
+
+        <div
+          class="municipal-photo"
+          style="
+            background-image:
+            linear-gradient(rgba(0,0,0,.03),rgba(0,0,0,.03)),
+            url('https://api.rutadelvinobolivia.com/img/attractives/60/277a960b-3295-4031-a5b5-5159bb573875.jpeg');
+          "
+        ></div>
+
+        <div class="municipal-copy reveal">
+
+          <div class="city-num">
+            Municipio 02
+          </div>
+
+          <h2>
+            Villa Abecia
+          </h2>
+
+          <p>
+            Villa Abecia, también conocida como Camataqui,
+            combina paisajes del Cañón de los Cintis,
+            pozas naturales, bodegas tradicionales,
+            patrimonio cultural y producción local.
+          </p>
+
+          <div class="mini-tags">
+
+            <span class="mini-tag">
+              Las Pozas
+            </span>
+
+            <span class="mini-tag">
+              Bodegas
+            </span>
+
+            <span class="mini-tag">
+              Viñedos
+            </span>
+
+            <span class="mini-tag">
+              Cultura
+            </span>
+
+            <span class="mini-tag">
+              Naturaleza
+            </span>
+
+          </div>
+
+          <div class="municipal-links">
+
+            <a
+              class="btn btn-wine"
+              href="https://rutadelvinobolivia.com/es/atractivos/villa-abecia.html"
+              target="_blank"
+              rel="noopener"
+            >
+              Más sobre Villa Abecia
+              <svg>
+                <use href="#icon-arrow"></use>
+              </svg>
+            </a>
+
+            <a
+              class="btn btn-outline"
+              href="https://rutadelvinobolivia.com/es/bodegas/la-caldera.html"
+              target="_blank"
+              rel="noopener"
+            >
+              Bodega La Caldera
+            </a>
+
+          </div>
+
+        </div>
+
+      </section>
+
+      <!-- LAS CARRERAS -->
+
+      <section class="municipal-detail">
+
+        <div
+          class="municipal-photo"
+          style="
+            background-image:
+            linear-gradient(rgba(0,0,0,.03),rgba(0,0,0,.03)),
+            url('https://api.rutadelvinobolivia.com/img/attractives/67/ffd572a2-2c90-46f1-bd41-03c91f12f18b.jpg');
+          "
+        ></div>
+
+        <div class="municipal-copy reveal">
+
+          <div class="city-num">
+            Municipio 03
+          </div>
+
+          <h2>
+            Las Carreras
+          </h2>
+
+          <p>
+            Las Carreras amplía la experiencia del Valle
+            hacia el patrimonio arqueológico, comunidades,
+            paisajes rurales y atractivos naturales,
+            complementando la propuesta vitivinícola.
+          </p>
+
+          <div class="mini-tags">
+
+            <span class="mini-tag">
+              Petroglifos
+            </span>
+
+            <span class="mini-tag">
+              Arqueología
+            </span>
+
+            <span class="mini-tag">
+              Ecoturismo
+            </span>
+
+            <span class="mini-tag">
+              Comunidades
+            </span>
+
+            <span class="mini-tag">
+              Naturaleza
+            </span>
+
+          </div>
+
+          <div class="municipal-links">
+
+            <a
+              class="btn btn-wine"
+              href="https://rutadelvinobolivia.com/es/atractivos/el-valle-de-petroglifos---las-carreras.html"
+              target="_blank"
+              rel="noopener"
+            >
+              Valle de los Petroglifos
+              <svg>
+                <use href="#icon-arrow"></use>
+              </svg>
+            </a>
+
+            <a
+              class="btn btn-outline"
+              href="https://rutadelvinobolivia.com/es/atractivos/las-rocas-e-isla-de-satoya---las-carreras.html"
+              target="_blank"
+              rel="noopener"
+            >
+              Satoya
+            </a>
+
+          </div>
+
+        </div>
+
+      </section>
+
+    </section>
+
+    <!-- ==========================================================
+         PÁGINA 4 — FERIA & CUMBRE
+         ========================================================== -->
+
+    <section class="page" id="page-feria">
+
+      <div class="inner-hero feria-hero">
+
+        <div class="inner-copy">
+
+          <div class="hero-eyebrow">
+            Mostrar · conectar · proyectar
+          </div>
+
+          <h1>
+            Feria &<br>
+            Cumbre.
+          </h1>
+
+          <p>
+            Un espacio para presentar productos,
+            experiencias y conocimiento del Valle de Cinti
+            ante visitantes, operadores, instituciones,
+            invitados nacionales e internacionales.
+          </p>
+
+        </div>
+
+      </div>
+
+      <!-- FERIA -->
+
+      <section class="section">
+
+        <div class="wrap">
+
+          <div class="section-head reveal">
+
+            <div>
+
+              <span class="kicker">
+                La feria
+              </span>
+
+              <h2>
+                Lo que produce el territorio.
+              </h2>
+
+            </div>
+
+            <p>
+              La feria funciona como una vitrina para que
+              productores, artesanos, bodegas, gastronomía
+              y prestadores de servicios puedan ser descubiertos
+              y posteriormente contactados.
+            </p>
+
+          </div>
+
+          <div class="fair-grid">
+
+            <article class="fair-card reveal">
+
+              <div class="fair-icon">
+                <svg>
+                  <use href="#icon-wine"></use>
+                </svg>
+              </div>
+
+              <div>
+
+                <h3>
+                  Vinos & singanis
+                </h3>
+
+                <p>
+                  Bodegas, productores, variedades,
+                  degustaciones e identidad vitivinícola.
+                </p>
+
+              </div>
+
+            </article>
+
+            <article class="fair-card reveal">
+
+              <div class="fair-icon">
+                <svg>
+                  <use href="#icon-store"></use>
+                </svg>
+              </div>
+
+              <div>
+
+                <h3>
+                  Productos locales
+                </h3>
+
+                <p>
+                  Frutas, productos transformados,
+                  alimentos y producción del Valle.
+                </p>
+
+              </div>
+
+            </article>
+
+            <article class="fair-card reveal">
+
+              <div class="fair-icon">
+                <svg>
+                  <use href="#icon-culture"></use>
+                </svg>
+              </div>
+
+              <div>
+
+                <h3>
+                  Artesanía & cultura
+                </h3>
+
+                <p>
+                  Expresiones culturales, objetos,
+                  patrimonio, historia e identidad local.
+                </p>
+
+              </div>
+
+            </article>
+
+            <article class="fair-card reveal">
+
+              <div class="fair-icon">
+                <svg>
+                  <use href="#icon-map"></use>
+                </svg>
+              </div>
+
+              <div>
+
+                <h3>
+                  Turismo & servicios
+                </h3>
+
+                <p>
+                  Atractivos, operadores, hospedaje,
+                  transporte, guías y experiencias.
+                </p>
+
+              </div>
+
+            </article>
+
+          </div>
+
+        </div>
+
+      </section>
+
+      <!-- CUMBRE -->
+
+      <section
+        class="section"
+        style="background:var(--cream)"
+      >
+
+        <div class="wrap">
+
+          <div class="section-head reveal">
+
+            <div>
+
+              <span class="kicker">
+                La cumbre
+              </span>
+
+              <h2>
+                Conocimiento que se convierte en acción.
+              </h2>
+
+            </div>
+
+            <p>
+              La cumbre puede funcionar como espacio
+              de intercambio entre municipios,
+              instituciones, actores privados,
+              especialistas, visitantes y aliados,
+              conectando la promoción turística
+              con una visión común de largo plazo.
+            </p>
+
+          </div>
+
+          <div class="summit-grid">
+
+            <article class="summit-card featured reveal">
+
+              <div class="summit-topic">
+                Territorio
+              </div>
+
+              <h3>
+                Marca Valle de Cinti
+              </h3>
+
+              <p>
+                Construcción de una identidad común capaz
+                de representar a los tres municipios
+                sin eliminar sus identidades propias.
+              </p>
+
+            </article>
+
+            <article class="summit-card reveal">
+
+              <div class="summit-topic">
+                Turismo
+              </div>
+
+              <h3>
+                Producto turístico integrado
+              </h3>
+
+              <p>
+                Articulación de rutas, atractivos,
+                bodegas, servicios y experiencias
+                para que el visitante recorra el territorio.
+              </p>
+
+            </article>
+
+            <article class="summit-card reveal">
+
+              <div class="summit-topic">
+                Patrimonio
+              </div>
+
+              <h3>
+                Cultura & arqueología
+              </h3>
+
+              <p>
+                Protección, investigación y puesta en valor
+                del patrimonio natural, histórico,
+                cultural y arqueológico.
+              </p>
+
+            </article>
+
+            <article class="summit-card featured reveal">
+
+              <div class="summit-topic">
+                Desarrollo
+              </div>
+
+              <h3>
+                Emprendimientos & alianzas
+              </h3>
+
+              <p>
+                Conectar actores públicos y privados,
+                productores, operadores e instituciones
+                para generar oportunidades sostenibles.
+              </p>
+
+            </article>
+
+            <article class="summit-card reveal">
+
+              <div class="summit-topic">
+                Información
+              </div>
+
+              <h3>
+                Catálogo territorial
+              </h3>
+
+              <p>
+                Construir información turística uniforme,
+                confiable y accesible sobre los
+                tres municipios.
+              </p>
+
+            </article>
+
+            <article class="summit-card reveal">
+
+              <div class="summit-topic">
+                Principios
+              </div>
+
+              <h3>
+                Participar · Escuchar · Concretar
+              </h3>
+
+              <p>
+                La articulación territorial debe avanzar
+                desde las ideas hacia acuerdos,
+                acciones y resultados concretos.
+              </p>
+
+            </article>
+
+          </div>
+
+        </div>
+
+      </section>
+
+      <!-- DIRECTORIO -->
+
+      <section class="section">
+
+        <div class="wrap">
+
+          <div class="section-head reveal">
+
+            <div>
+
+              <span class="kicker">
+                Directorio demo
+              </span>
+
+              <h2>
+                Encuentra algo específico.
+              </h2>
+
+            </div>
+
+            <p>
+              Esta sección responde a una necesidad central:
+              que la página no entregue solamente información
+              general. Cada tarjeta lleva a una bodega,
+              atractivo o experiencia específica.
+            </p>
+
+          </div>
+
+          <div class="directory-tools reveal">
+
+            <div class="filters">
+
+              <button
+                class="filter-btn active"
+                data-filter="all"
+              >
+                Todo
+              </button>
+
+              <button
+                class="filter-btn"
+                data-filter="camargo"
+              >
+                Camargo
+              </button>
+
+              <button
+                class="filter-btn"
+                data-filter="abecia"
+              >
+                Villa Abecia
+              </button>
+
+              <button
+                class="filter-btn"
+                data-filter="carreras"
+              >
+                Las Carreras
+              </button>
+
+              <button
+                class="filter-btn"
+                data-filter="bodega"
+              >
+                Bodegas
+              </button>
+
+              <button
+                class="filter-btn"
+                data-filter="atractivo"
+              >
+                Atractivos
+              </button>
+
+            </div>
+
+            <label class="directory-search">
+
+              <input
+                type="search"
+                id="directorySearch"
+                placeholder="Buscar bodega, atractivo o municipio..."
+                aria-label="Buscar en el directorio"
+              >
+
+              <svg>
+                <use href="#icon-search"></use>
+              </svg>
+
+            </label>
+
+          </div>
+
+          <div
+            class="directory-grid"
+            id="directoryGrid"
+          >
+
+            <!-- CAMARGO 1 -->
+
+            <article
+              class="directory-card reveal"
+              data-city="camargo"
+              data-type="bodega"
+              data-search="cepa de oro camargo vino singani bodega"
+            >
+
+              <div class="directory-img">
+
+                <img
+                  src="https://api.rutadelvinobolivia.com/img/wineries/23/f1a0b718-6b35-4132-92b5-49757a3eeaab.jpeg"
+                  alt="Vinos del Valle de Cinti"
+                  loading="lazy"
+                >
+
+                <span class="directory-badge">
+                  Bodega
+                </span>
+
+              </div>
+
+              <div class="directory-body">
+
+                <span class="city">
+                  Camargo
+                </span>
+
+                <h3>
+                  Cepa de Oro
+                </h3>
+
+                <p>
+                  Bodega familiar vinculada a vinos,
+                  singani y tradición vitivinícola del Valle.
+                </p>
+
+                <a
+                  href="https://rutadelvinobolivia.com/es/bodegas/cepa-de-oro.html"
+                  target="_blank"
+                  rel="noopener"
+                >
+                  Abrir información
+                  <svg>
+                    <use href="#icon-arrow"></use>
+                  </svg>
+                </a>
+
+              </div>
+
+            </article>
+
+            <!-- CAMARGO 2 -->
+
+            <article
+              class="directory-card reveal"
+              data-city="camargo"
+              data-type="bodega"
+              data-search="san pedro camargo hacienda bodega vino singani"
+            >
+
+              <div class="directory-img">
+
+                <img
+                  src="https://api.rutadelvinobolivia.com/img/attractives/63/27aac3de-73be-4056-be35-924ec6f942eb.jpg"
+                  alt="Arquitectura tradicional de Camargo"
+                  loading="lazy"
+                >
+
+                <span class="directory-badge">
+                  Bodega histórica
+                </span>
+
+              </div>
+
+              <div class="directory-body">
+
+                <span class="city">
+                  Camargo
+                </span>
+
+                <h3>
+                  San Pedro
+                </h3>
+
+                <p>
+                  Hacienda vitivinícola histórica
+                  vinculada a la producción tradicional
+                  de vinos y singanis.
+                </p>
+
+                <a
+                  href="https://rutadelvinobolivia.com/es/bodegas/san-pedro.html"
+                  target="_blank"
+                  rel="noopener"
+                >
+                  Abrir información
+                  <svg>
+                    <use href="#icon-arrow"></use>
+                  </svg>
+                </a>
+
+              </div>
+
+            </article>
+
+            <!-- CAMARGO 3 -->
+
+            <article
+              class="directory-card reveal"
+              data-city="camargo"
+              data-type="atractivo"
+              data-search="cascada sarcaca camargo naturaleza aventura"
+            >
+
+              <div class="directory-img">
+
+                <img
+                  src="https://api.rutadelvinobolivia.com/img/attractives/106/c7126902-e805-45db-87c0-faf287421820.jpg"
+                  alt="Cascada de Sarcaca"
+                  loading="lazy"
+                >
+
+                <span class="directory-badge">
+                  Naturaleza
+                </span>
+
+              </div>
+
+              <div class="directory-body">
+
+                <span class="city">
+                  Camargo
+                </span>
+
+                <h3>
+                  Cascada de Sarcaca
+                </h3>
+
+                <p>
+                  Destino natural para caminata,
+                  fotografía y experiencias de aventura.
+                </p>
+
+                <a
+                  href="https://rutadelvinobolivia.com/es/atractivos/cascada-de-sarcaca---camargo.html"
+                  target="_blank"
+                  rel="noopener"
+                >
+                  Abrir información
+                  <svg>
+                    <use href="#icon-arrow"></use>
+                  </svg>
+                </a>
+
+              </div>
+
+            </article>
+
+            <!-- ABECIA 1 -->
+
+            <article
+              class="directory-card reveal"
+              data-city="abecia"
+              data-type="bodega"
+              data-search="la caldera villa abecia bodega vino uvas"
+            >
+
+              <div class="directory-img">
+
+                <img
+                  src="https://api.rutadelvinobolivia.com/img/wineries/56/e005934f-1ff6-4c1f-9fc2-33ad96c9de89.jpg"
+                  alt="Bodega tradicional cerca de Villa Abecia"
+                  loading="lazy"
+                >
+
+                <span class="directory-badge">
+                  Bodega
+                </span>
+
+              </div>
+
+              <div class="directory-body">
+
+                <span class="city">
+                  Villa Abecia
+                </span>
+
+                <h3>
+                  La Caldera
+                </h3>
+
+                <p>
+                  Bodega tradicional cercana a Villa Abecia,
+                  vinculada a vides antiguas y producción artesanal.
+                </p>
+
+                <a
+                  href="https://rutadelvinobolivia.com/es/bodegas/la-caldera.html"
+                  target="_blank"
+                  rel="noopener"
+                >
+                  Abrir información
+                  <svg>
+                    <use href="#icon-arrow"></use>
+                  </svg>
+                </a>
+
+              </div>
+
+            </article>
+
+            <!-- ABECIA 2 -->
+
+            <article
+              class="directory-card reveal"
+              data-city="abecia"
+              data-type="atractivo"
+              data-search="las pozas villa abecia agua naturaleza"
+            >
+
+              <div class="directory-img">
+
+                <img
+                  src="https://api.rutadelvinobolivia.com/img/attractives/60/277a960b-3295-4031-a5b5-5159bb573875.jpeg"
+                  alt="Las Pozas de Villa Abecia"
+                  loading="lazy"
+                >
+
+                <span class="directory-badge">
+                  Naturaleza
+                </span>
+
+              </div>
+
+              <div class="directory-body">
+
+                <span class="city">
+                  Villa Abecia
+                </span>
+
+                <h3>
+                  Las Pozas
+                </h3>
+
+                <p>
+                  Uno de los atractivos naturales
+                  más representativos del municipio,
+                  formado por agua, roca y pequeñas cascadas.
+                </p>
+
+                <a
+                  href="https://rutadelvinobolivia.com/es/atractivos/las-pozas-de-villa-abecia.html"
+                  target="_blank"
+                  rel="noopener"
+                >
+                  Abrir información
+                  <svg>
+                    <use href="#icon-arrow"></use>
+                  </svg>
+                </a>
+
+              </div>
+
+            </article>
+
+            <!-- ABECIA 3 -->
+
+            <article
+              class="directory-card reveal"
+              data-city="abecia"
+              data-type="atractivo"
+              data-search="plaza 25 mayo villa abecia cultura"
+            >
+
+              <div class="directory-img">
+
+                <img
+                  src="https://api.rutadelvinobolivia.com/img/attractives/57/89c7323c-11de-43b5-80a3-d5fab2bdb5cd.jpg"
+                  alt="Plaza 25 de Mayo de Villa Abecia"
+                  loading="lazy"
+                >
+
+                <span class="directory-badge">
+                  Cultura
+                </span>
+
+              </div>
+
+              <div class="directory-body">
+
+                <span class="city">
+                  Villa Abecia
+                </span>
+
+                <h3>
+                  Plaza 25 de Mayo
+                </h3>
+
+                <p>
+                  Espacio urbano vinculado con la
+                  cultura, comunidad e identidad local.
+                </p>
+
+                <a
+                  href="https://rutadelvinobolivia.com/es/atractivos/plaza-25-de-mayo---villa-abecia.html"
+                  target="_blank"
+                  rel="noopener"
+                >
+                  Abrir información
+                  <svg>
+                    <use href="#icon-arrow"></use>
+                  </svg>
+                </a>
+
+              </div>
+
+            </article>
+
+            <!-- CARRERAS 1 -->
+
+            <article
+              class="directory-card reveal"
+              data-city="carreras"
+              data-type="atractivo"
+              data-search="valle petroglifos las carreras arqueologia patrimonio"
+            >
+
+              <div class="directory-img">
+
+                <img
+                  src="https://api.rutadelvinobolivia.com/img/attractives/67/ffd572a2-2c90-46f1-bd41-03c91f12f18b.jpg"
+                  alt="Petroglifos de Las Carreras"
+                  loading="lazy"
+                >
+
+                <span class="directory-badge">
+                  Arqueología
+                </span>
+
+              </div>
+
+              <div class="directory-body">
+
+                <span class="city">
+                  Las Carreras
+                </span>
+
+                <h3>
+                  Valle de los Petroglifos
+                </h3>
+
+                <p>
+                  Patrimonio arqueológico que amplía
+                  la ruta hacia una lectura histórica
+                  y cultural del territorio.
+                </p>
+
+                <a
+                  href="https://rutadelvinobolivia.com/es/atractivos/el-valle-de-petroglifos---las-carreras.html"
+                  target="_blank"
+                  rel="noopener"
+                >
+                  Abrir información
+                  <svg>
+                    <use href="#icon-arrow"></use>
+                  </svg>
+                </a>
+
+              </div>
+
+            </article>
+
+            <!-- CARRERAS 2 -->
+
+            <article
+              class="directory-card reveal"
+              data-city="carreras"
+              data-type="atractivo"
+              data-search="satoya las carreras rocas naturaleza ecoturismo"
+            >
+
+              <div class="directory-img">
+
+                <img
+                  src="https://api.rutadelvinobolivia.com/img/attractives/70/93a925b6-f6a6-49ba-bb99-c246629c75c5.jpg"
+                  alt="Entorno natural de Satoya en Las Carreras"
+                  loading="lazy"
+                >
+
+                <span class="directory-badge">
+                  Ecoturismo
+                </span>
+
+              </div>
+
+              <div class="directory-body">
+
+                <span class="city">
+                  Las Carreras
+                </span>
+
+                <h3>
+                  Rocas e Isla de Satoya
+                </h3>
+
+                <p>
+                  Paisaje de roca, vegetación y quebradas
+                  que complementa la oferta de naturaleza.
+                </p>
+
+                <a
+                  href="https://rutadelvinobolivia.com/es/atractivos/las-rocas-e-isla-de-satoya---las-carreras.html"
+                  target="_blank"
+                  rel="noopener"
+                >
+                  Abrir información
+                  <svg>
+                    <use href="#icon-arrow"></use>
+                  </svg>
+                </a>
+
+              </div>
+
+            </article>
+
+          </div>
+
+          <div
+            class="empty-state"
+            id="emptyState"
+          >
+            No se encontraron resultados con ese filtro.
+          </div>
+
+        </div>
+
+      </section>
+
+    </section>
+
+    <!-- ==========================================================
+         PÁGINA 5 — PLANIFICA
+         ========================================================== -->
+
+    <section class="page" id="page-planifica">
+
+      <div class="inner-hero plan-hero">
+
+        <div class="inner-copy">
+
+          <div class="hero-eyebrow">
+            Planifica · conecta · visita
+          </div>
+
+          <h1>
+            Convierte el interés<br>
+            en una visita.
+          </h1>
+
+          <p>
+            Información clara para comprender el territorio,
+            preparar la ruta y acceder a enlaces específicos
+            de turismo, bodegas y atractivos.
+          </p>
+
+        </div>
+
+      </div>
+
+      <section class="section">
+
+        <div class="wrap">
+
+          <div class="section-head reveal">
+
+            <div>
+
+              <span class="kicker">
+                Antes de viajar
+              </span>
+
+              <h2>
+                Un territorio conectado por carretera.
+              </h2>
+
+            </div>
+
+            <p>
+              Camargo, Villa Abecia y Las Carreras
+              conforman un corredor turístico del sur
+              de Chuquisaca. Los horarios, condiciones,
+              transporte y disponibilidad de visitas
+              deben confirmarse al momento de organizar
+              cada recorrido.
+            </p>
+
+          </div>
+
+          <div class="plan-grid">
+
+            <article class="plan-card dark reveal">
+
+              <h3>
+                Recorrido territorial
+              </h3>
+
+              <div class="plan-row">
+
+                <svg>
+                  <use href="#icon-map"></use>
+                </svg>
+
+                <div>
+                  <strong>
+                    Camargo
+                  </strong>
+
+                  <span>
+                    Punto norte del recorrido y conexión
+                    con la oferta turística de Camargo.
+                  </span>
+                </div>
+
+              </div>
+
+              <div class="plan-row">
+
+                <svg>
+                  <use href="#icon-map"></use>
+                </svg>
+
+                <div>
+                  <strong>
+                    Villa Abecia
+                  </strong>
+
+                  <span>
+                    Tramo con pozas, bodegas,
+                    patrimonio y paisaje.
+                  </span>
+                </div>
+
+              </div>
+
+              <div class="plan-row">
+
+                <svg>
+                  <use href="#icon-map"></use>
+                </svg>
+
+                <div>
+                  <strong>
+                    Las Carreras
+                  </strong>
+
+                  <span>
+                    Patrimonio arqueológico,
+                    naturaleza y comunidades.
+                  </span>
+                </div>
+
+              </div>
+
+              <div class="plan-row">
+
+                <svg>
+                  <use href="#icon-bus"></use>
+                </svg>
+
+                <div>
+                  <strong>
+                    Transporte
+                  </strong>
+
+                  <span>
+                    Confirma horarios y disponibilidad
+                    antes de iniciar cada tramo.
+                  </span>
+                </div>
+
+              </div>
+
+            </article>
+
+            <article class="plan-card reveal">
+
+              <h3>
+                Para disfrutar la ruta
+              </h3>
+
+              <div class="plan-row">
+
+                <svg>
+                  <use href="#icon-sun"></use>
+                </svg>
+
+                <div>
+                  <strong>
+                    Protección solar
+                  </strong>
+
+                  <span>
+                    Sombrero, bloqueador y ropa
+                    adecuada para recorridos exteriores.
+                  </span>
+                </div>
+
+              </div>
+
+              <div class="plan-row">
+
+                <svg>
+                  <use href="#icon-water"></use>
+                </svg>
+
+                <div>
+                  <strong>
+                    Hidratación
+                  </strong>
+
+                  <span>
+                    Lleva agua suficiente para
+                    senderos y atractivos naturales.
+                  </span>
+                </div>
+
+              </div>
+
+              <div class="plan-row">
+
+                <svg>
+                  <use href="#icon-map"></use>
+                </svg>
+
+                <div>
+                  <strong>
+                    Selecciona tu ruta
+                  </strong>
+
+                  <span>
+                    Elige previamente bodegas,
+                    atractivos y experiencias.
+                  </span>
+                </div>
+
+              </div>
+
+              <div class="plan-row">
+
+                <svg>
+                  <use href="#icon-users"></use>
+                </svg>
+
+                <div>
+                  <strong>
+                    Contacto local
+                  </strong>
+
+                  <span>
+                    Recomendado para sitios arqueológicos,
+                    senderos y visitas coordinadas.
+                  </span>
+                </div>
+
+              </div>
+
+            </article>
+
+          </div>
+
+        </div>
+
+      </section>
+
+      <!-- CONTACTO -->
+
+      <section class="section compact">
+
+        <div class="wrap">
+
+          <div
+            class="contact-panel reveal"
+            id="contacto"
+          >
+
+            <div>
+
+              <span
+                class="kicker"
+                style="color:var(--gold-soft)"
+              >
+                Conecta con el Valle
+              </span>
+
+              <h2>
+                Más información, sin perderse en el camino.
+              </h2>
+
+              <p>
+                En esta demo los enlaces conducen a fuentes
+                turísticas existentes. En la versión final
+                este espacio puede integrar WhatsApp,
+                correo oficial del Clúster, formulario
+                para visitantes, operadores, bodegas
+                y expositores de la feria.
+              </p>
+
+              <div class="contact-actions">
+
+                <button
+                  class="btn btn-primary"
+                  id="contactDemo"
+                >
+                  Contactar al evento
+                </button>
+
+                <button
+                  class="btn btn-light"
+                  data-route="feria"
+                >
+                  Ver directorio
+                </button>
+
+              </div>
+
+            </div>
+
+            <div class="contact-box">
+
+              <strong>
+                Más información
+              </strong>
+
+              <p>
+                Referencias directas disponibles
+                durante la etapa de demostración.
+              </p>
+
+              <div class="contact-links">
+
+                <a
+                  href="https://vivecamargo.com/"
+                  target="_blank"
+                  rel="noopener"
+                >
+                  Camargo · Turismo
+                </a>
+
+                <a
+                  href="https://rutadelvinobolivia.com/es/atractivos/villa-abecia.html"
+                  target="_blank"
+                  rel="noopener"
+                >
+                  Villa Abecia · Turismo
+                </a>
+
+                <a
+                  href="https://rutadelvinobolivia.com/es/atractivos/el-valle-de-petroglifos---las-carreras.html"
+                  target="_blank"
+                  rel="noopener"
+                >
+                  Las Carreras · Turismo
+                </a>
+
+                <a
+                  href="https://rutadelvinobolivia.com/es/valle-de-cinti.html"
+                  target="_blank"
+                  rel="noopener"
+                >
+                  Ruta del Vino · Valle de Cinti
+                </a>
+
+              </div>
+
+            </div>
+
+          </div>
+
+        </div>
+
+      </section>
+
+    </section>
+
+  </main>
+
+  <!-- ============================================================
+       STICKY CTA
+       ============================================================ -->
+
+  <button
+    class="sticky-cta"
+    data-route="planifica"
+    aria-label="Planifica tu visita"
+  >
+
+    <svg>
+      <use href="#icon-map"></use>
+    </svg>
+
+    <span>
+      Planifica tu visita
+    </span>
+
+  </button>
+
+  <div
+    class="toast"
+    id="toast"
+  >
+    Demo: aquí se conectará el contacto oficial del evento.
+  </div>
+
+  <!-- ============================================================
+       FOOTER
+       ============================================================ -->
+
+  <footer>
+
+    <div class="footer-grid">
+
+      <div>
+
+        <div class="footer-brand">
+
+          <span class="brand-mark">
+            <svg>
+              <use href="#icon-grape"></use>
+            </svg>
+          </span>
+
+          <h3>
+            Valle de Cinti
+          </h3>
+
+        </div>
+
+        <p>
+          Portal demostrativo para la articulación
+          turística de Camargo, Villa Abecia y Las Carreras,
+          bajo una visión común de turismo eco-cultural,
+          vitivinicultura, patrimonio, producción y cooperación.
+        </p>
+
+      </div>
+
+      <div class="footer-col">
+
+        <strong>
+          Explora
+        </strong>
+
+        <button data-route="ruta">
+          La Ruta
+        </button>
+
+        <button data-route="municipios">
+          Municipios
+        </button>
+
+        <button data-route="feria">
+          Feria & Cumbre
+        </button>
+
+      </div>
+
+      <div class="footer-col">
+
+        <strong>
+          Territorio
+        </strong>
+
+        <button data-route="municipios">
+          Camargo
+        </button>
+
+        <button data-route="municipios">
+          Villa Abecia
+        </button>
+
+        <button data-route="municipios">
+          Las Carreras
+        </button>
+
+      </div>
+
+      <div class="footer-col">
+
+        <strong>
+          Más información
+        </strong>
+
+        <a
+          href="https://vivecamargo.com/"
+          target="_blank"
+          rel="noopener"
+        >
+          Turismo Camargo
+        </a>
+
+        <a
+          href="https://rutadelvinobolivia.com/es/valle-de-cinti.html"
+          target="_blank"
+          rel="noopener"
+        >
+          Ruta del Vino Bolivia
+        </a>
+
+        <button data-route="planifica">
+          Planifica tu visita
+        </button>
+
+      </div>
+
+    </div>
+
+    <div class="footer-copy">
+
+      <span>
+        © 2026 · Demo Feria & Cumbre de Turismo del Valle de Cinti
+      </span>
+
+      <span>
+        Camargo · Villa Abecia · Las Carreras
+      </span>
+
+    </div>
+
+  </footer>
+
+  <!-- ============================================================
+       LEAFLET
+       ============================================================ -->
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+  <script>
+    /* ============================================================
+       01. ROUTER SPA
+       5 páginas dentro de un solo HTML.
+       ============================================================ */
+
+    const pages = [
+      ...document.querySelectorAll(".page")
+    ];
+
+    const routeButtons = [
+      ...document.querySelectorAll("[data-route]")
+    ];
+
+    const navLinks = document.getElementById("navLinks");
+    const menuBtn = document.getElementById("menuBtn");
+    const header = document.getElementById("siteHeader");
+
+    function setRoute(route, updateHash = true){
+
+      const target = document.getElementById(
+        "page-" + route
+      );
+
+      if(!target) return;
+
+      pages.forEach(page => {
+        page.classList.remove("active");
+      });
+
+      target.classList.add("active");
+
+      document
+        .querySelectorAll(".nav-link")
+        .forEach(button => {
+
+          button.classList.toggle(
+            "active",
+            button.dataset.route === route
+          );
+
+        });
+
+      if(updateHash){
+
+        history.pushState(
+          null,
+          "",
+          "#" + route
+        );
+
+      }
+
+      closeMenu();
+
+      window.scrollTo({
+        top:0,
+        behavior:"instant"
+      });
+
+      observeReveals();
+
+      if(route === "ruta"){
+        initMap();
+
+        setTimeout(() => {
+          if(routeMap){
+            routeMap.invalidateSize();
+          }
+        },180);
+      }
+    }
+
+    routeButtons.forEach(button => {
+
+      button.addEventListener(
+        "click",
+        () => {
+
+          const route = button.dataset.route;
+
+          if(route){
+            setRoute(route);
+          }
+
+        }
+      );
+
+    });
+
+    window.addEventListener(
+      "popstate",
+      () => {
+
+        const route =
+          location.hash.replace("#","") ||
+          "inicio";
+
+        setRoute(route,false);
+
+      }
+    );
+
+    /* ============================================================
+       02. HEADER
+       ============================================================ */
+
+    window.addEventListener(
+      "scroll",
+      () => {
+
+        header.classList.toggle(
+          "scrolled",
+          window.scrollY > 35
+        );
+
+      }
+    );
+
+    /* ============================================================
+       03. MENÚ MÓVIL
+       ============================================================ */
+
+    function closeMenu(){
+
+      navLinks.classList.remove("mobile");
+
+      document.body.classList.remove(
+        "menu-open"
+      );
+
+      menuBtn.setAttribute(
+        "aria-expanded",
+        "false"
+      );
+
+      menuBtn.innerHTML = `
+        <svg>
+          <use href="#icon-menu"></use>
+        </svg>
+      `;
+
+    }
+
+    menuBtn.addEventListener(
+      "click",
+      () => {
+
+        const isOpen =
+          navLinks.classList.toggle("mobile");
+
+        document.body.classList.toggle(
+          "menu-open",
+          isOpen
+        );
+
+        menuBtn.setAttribute(
+          "aria-expanded",
+          String(isOpen)
+        );
+
+        menuBtn.innerHTML = isOpen
+          ? `
+            <svg>
+              <use href="#icon-close"></use>
+            </svg>
+          `
+          : `
+            <svg>
+              <use href="#icon-menu"></use>
+            </svg>
+          `;
+
+      }
+    );
+
+    /* ============================================================
+       04. ANIMACIONES
+       ============================================================ */
+
+    let revealObserver;
+
+    function observeReveals(){
+
+      if(revealObserver){
+        revealObserver.disconnect();
+      }
+
+      revealObserver =
+        new IntersectionObserver(
+          entries => {
+
+            entries.forEach(entry => {
+
+              if(entry.isIntersecting){
+
+                entry.target.classList.add("in");
+
+                revealObserver.unobserve(
+                  entry.target
+                );
+
+              }
+
             });
-            // Mostrar la seleccionada
-            const target = document.getElementById('page-' + pageId);
-            if (target) {
-                target.classList.add('active');
-                window.scrollTo({ top: 0, behavior: 'smooth' });
-            }
-            // Cerrar menú móvil si está abierto
-            const navMenu = document.getElementById('nav-menu');
-            if (!navMenu.classList.contains('hidden')) {
-                navMenu.classList.add('hidden');
-            }
+
+          },
+          {
+            threshold:.1
+          }
+        );
+
+      document
+        .querySelectorAll(
+          ".page.active .reveal"
+        )
+        .forEach(element => {
+
+          element.classList.remove("in");
+
+          revealObserver.observe(element);
+
+        });
+
+    }
+
+    /* ============================================================
+       05. CARRUSEL
+       ============================================================ */
+
+    const carousel =
+      document.getElementById("carousel");
+
+    const slides = [
+      ...carousel.children
+    ];
+
+    const carouselPrev =
+      document.getElementById(
+        "carouselPrev"
+      );
+
+    const carouselNext =
+      document.getElementById(
+        "carouselNext"
+      );
+
+    const carouselDots =
+      document.getElementById(
+        "carouselDots"
+      );
+
+    let slideIndex = 0;
+
+    slides.forEach(
+      (_,index) => {
+
+        const dot =
+          document.createElement("button");
+
+        dot.className =
+          "carousel-dot" +
+          (index === 0 ? " active" : "");
+
+        dot.setAttribute(
+          "aria-label",
+          "Ir a fotografía " + (index + 1)
+        );
+
+        dot.addEventListener(
+          "click",
+          () => {
+
+            slideIndex = index;
+            updateCarousel();
+
+          }
+        );
+
+        carouselDots.appendChild(dot);
+
+      }
+    );
+
+    function updateCarousel(){
+
+      carousel.style.transform =
+        `translateX(-${slideIndex * 100}%)`;
+
+      document
+        .querySelectorAll(
+          ".carousel-dot"
+        )
+        .forEach(
+          (dot,index) => {
+
+            dot.classList.toggle(
+              "active",
+              index === slideIndex
+            );
+
+          }
+        );
+
+    }
+
+    carouselPrev.addEventListener(
+      "click",
+      () => {
+
+        slideIndex =
+          (slideIndex - 1 + slides.length)
+          % slides.length;
+
+        updateCarousel();
+
+      }
+    );
+
+    carouselNext.addEventListener(
+      "click",
+      () => {
+
+        slideIndex =
+          (slideIndex + 1)
+          % slides.length;
+
+        updateCarousel();
+
+      }
+    );
+
+    let touchStartX = 0;
+    let touchCurrentX = 0;
+
+    carousel.addEventListener(
+      "touchstart",
+      event => {
+
+        touchStartX =
+          event.touches[0].clientX;
+
+        touchCurrentX =
+          touchStartX;
+
+      },
+      {
+        passive:true
+      }
+    );
+
+    carousel.addEventListener(
+      "touchmove",
+      event => {
+
+        touchCurrentX =
+          event.touches[0].clientX;
+
+      },
+      {
+        passive:true
+      }
+    );
+
+    carousel.addEventListener(
+      "touchend",
+      () => {
+
+        const distance =
+          touchCurrentX - touchStartX;
+
+        if(Math.abs(distance) < 45){
+          return;
         }
 
-        // Toggle Menú Hamburguesa Móvil
-        const menuBtn = document.getElementById('menu-btn');
-        const navMenu = document.getElementById('nav-menu');
-        if (menuBtn && navMenu) {
-            menuBtn.addEventListener('click', () => {
-                navMenu.classList.toggle('hidden');
-                navMenu.classList.toggle('flex');
-            });
+        if(distance < 0){
+
+          slideIndex =
+            (slideIndex + 1)
+            % slides.length;
+
+        }else{
+
+          slideIndex =
+            (
+              slideIndex - 1 +
+              slides.length
+            )
+            % slides.length;
+
         }
-    </script>
+
+        updateCarousel();
+
+      }
+    );
+
+    /* ============================================================
+       06. MAPA
+       ============================================================ */
+
+    let routeMap = null;
+
+    let mapMarkers = {};
+
+    const locations = {
+
+      camargo:{
+        name:"Camargo",
+        coords:[
+          -20.6413,
+          -65.20885
+        ],
+        description:
+          "Vitivinicultura, patrimonio, bodegas y naturaleza."
+      },
+
+      abecia:{
+        name:"Villa Abecia",
+        coords:[
+          -20.97454,
+          -65.23074
+        ],
+        description:
+          "Pozas, bodegas, cultura y Cañón de los Cintis."
+      },
+
+      carreras:{
+        name:"Las Carreras",
+        coords:[
+          -21.20779,
+          -65.21039
+        ],
+        description:
+          "Petroglifos, comunidades, naturaleza y ecoturismo."
+      }
+
+    };
+
+    function initMap(){
+
+      if(routeMap) return;
+
+      if(typeof L === "undefined"){
+
+        document.getElementById(
+          "routeMap"
+        ).innerHTML = `
+          <div style="
+            height:100%;
+            min-height:430px;
+            display:grid;
+            place-items:center;
+            padding:30px;
+            text-align:center;
+            color:#68716B;
+          ">
+            El mapa requiere conexión a internet.
+          </div>
+        `;
+
+        return;
+      }
+
+      routeMap = L.map(
+        "routeMap",
+        {
+          scrollWheelZoom:false
+        }
+      ).setView(
+        [
+          -20.92,
+          -65.22
+        ],
+        9
+      );
+
+      L.tileLayer(
+        "https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",
+        {
+          maxZoom:18,
+          attribution:
+            "&copy; OpenStreetMap"
+        }
+      ).addTo(routeMap);
+
+      const routeCoords = [
+        locations.camargo.coords,
+        locations.abecia.coords,
+        locations.carreras.coords
+      ];
+
+      L.polyline(
+        routeCoords,
+        {
+          color:"#8D432F",
+          weight:4,
+          opacity:.78,
+          dashArray:"8 8"
+        }
+      ).addTo(routeMap);
+
+      Object.entries(
+        locations
+      ).forEach(
+        ([key,location]) => {
+
+          const marker =
+            L.marker(
+              location.coords
+            )
+            .addTo(routeMap);
+
+          marker.bindPopup(`
+            <div class="map-popup">
+              <h4>
+                ${location.name}
+              </h4>
+              <p>
+                ${location.description}
+              </p>
+            </div>
+          `);
+
+          mapMarkers[key] =
+            marker;
+
+        }
+      );
+
+      const bounds =
+        L.latLngBounds(
+          routeCoords
+        );
+
+      routeMap.fitBounds(
+        bounds,
+        {
+          padding:[
+            45,
+            45
+          ]
+        }
+      );
+
+    }
+
+    document
+      .querySelectorAll(
+        "[data-focus]"
+      )
+      .forEach(
+        button => {
+
+          button.addEventListener(
+            "click",
+            () => {
+
+              initMap();
+
+              const key =
+                button.dataset.focus;
+
+              const location =
+                locations[key];
+
+              if(
+                !location ||
+                !routeMap
+              ){
+                return;
+              }
+
+              routeMap.flyTo(
+                location.coords,
+                12,
+                {
+                  duration:1
+                }
+              );
+
+              setTimeout(
+                () => {
+
+                  if(mapMarkers[key]){
+                    mapMarkers[key].openPopup();
+                  }
+
+                },
+                800
+              );
+
+            }
+          );
+
+        }
+      );
+
+    /* ============================================================
+       07. DIRECTORIO / FILTROS
+       ============================================================ */
+
+    const filterButtons = [
+      ...document.querySelectorAll(
+        ".filter-btn"
+      )
+    ];
+
+    const directoryCards = [
+      ...document.querySelectorAll(
+        ".directory-card"
+      )
+    ];
+
+    const directorySearch =
+      document.getElementById(
+        "directorySearch"
+      );
+
+    const emptyState =
+      document.getElementById(
+        "emptyState"
+      );
+
+    let currentFilter = "all";
+
+    function normalizeText(text){
+
+      return text
+        .normalize("NFD")
+        .replace(
+          /[\u0300-\u036f]/g,
+          ""
+        )
+        .toLowerCase()
+        .trim();
+
+    }
+
+    function applyDirectoryFilters(){
+
+      const search =
+        normalizeText(
+          directorySearch.value
+        );
+
+      let visible = 0;
+
+      directoryCards.forEach(
+        card => {
+
+          const city =
+            card.dataset.city;
+
+          const type =
+            card.dataset.type;
+
+          const searchData =
+            normalizeText(
+              card.dataset.search || ""
+            );
+
+          const filterMatch =
+            currentFilter === "all" ||
+            city === currentFilter ||
+            type === currentFilter;
+
+          const searchMatch =
+            !search ||
+            searchData.includes(search);
+
+          const show =
+            filterMatch &&
+            searchMatch;
+
+          card.hidden = !show;
+
+          if(show){
+            visible++;
+          }
+
+        }
+      );
+
+      emptyState.classList.toggle(
+        "show",
+        visible === 0
+      );
+
+    }
+
+    filterButtons.forEach(
+      button => {
+
+        button.addEventListener(
+          "click",
+          () => {
+
+            currentFilter =
+              button.dataset.filter;
+
+            filterButtons.forEach(
+              item => {
+
+                item.classList.toggle(
+                  "active",
+                  item === button
+                );
+
+              }
+            );
+
+            applyDirectoryFilters();
+
+          }
+        );
+
+      }
+    );
+
+    directorySearch.addEventListener(
+      "input",
+      applyDirectoryFilters
+    );
+
+    /* ============================================================
+       08. CONTACTO DEMO
+       ============================================================ */
+
+    const toast =
+      document.getElementById("toast");
+
+    let toastTimeout;
+
+    function showToast(){
+
+      clearTimeout(
+        toastTimeout
+      );
+
+      toast.classList.add(
+        "show"
+      );
+
+      toastTimeout =
+        setTimeout(
+          () => {
+
+            toast.classList.remove(
+              "show"
+            );
+
+          },
+          3300
+        );
+
+    }
+
+    document
+      .getElementById(
+        "contactDemo"
+      )
+      .addEventListener(
+        "click",
+        showToast
+      );
+
+    /* ============================================================
+       09. FALLBACK DE IMÁGENES
+       ============================================================ */
+
+    document
+      .querySelectorAll("img")
+      .forEach(
+        image => {
+
+          image.addEventListener(
+            "error",
+            () => {
+
+              const parent =
+                image.parentElement;
+
+              image.style.display =
+                "none";
+
+              if(parent){
+                parent.classList.add(
+                  "img-fallback"
+                );
+              }
+
+            }
+          );
+
+        }
+      );
+
+    /* ============================================================
+       10. CARGA INICIAL
+       ============================================================ */
+
+    const initialRoute =
+      location.hash.replace("#","") ||
+      "inicio";
+
+    setRoute(
+      initialRoute,
+      false
+    );
+
+  </script>
+
 </body>
 </html>
